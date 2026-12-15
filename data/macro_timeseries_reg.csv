@@ -1,0 +1,5 @@
+Model,Variable,Label,Coef,SE_HAC,t_stat,p_value,Stars,R2,R2_Adj,N_Months,HAC_MaxLags
+Market TS: VW AH Premium Index (HAC maxlags=6),const,Intercept,24.0545,2.4951,9.641,0.0,***,0.203,0.1859,144,6
+Market TS: VW AH Premium Index (HAC maxlags=6),Yield_Spread,"Yield_Spread (US10Y - CN10Y, pp)",1.643,0.8648,1.9,0.0575,*,0.203,0.1859,144,6
+Market TS: VW AH Premium Index (HAC maxlags=6),FX_Monthly_Chg_Pct,FX_Monthly_Chg_Pct (CNY/HKD %),0.0001,0.5115,0.0,0.9999,,0.203,0.1859,144,6
+Market TS: VW AH Premium Index (HAC maxlags=6),Market_Log_Rel_Share_Vol,Market_Log_Rel_Share_Vol (Mean log Vol_A/Vol_H),6.2796,3.027,2.075,0.038,**,0.203,0.1859,144,6

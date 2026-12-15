@@ -1,0 +1,11 @@
+Horizon,Specification,Coef_AH_Premium_End,SE_Clustered,t_stat,p_value,Stars,Intercept,R2,R2_Within,N,Controls,Month_FE,Firm_FE
+3M,Pooled OLS (Firm-Clustered SE),-0.0411,0.0087,-4.73,0.0,***,1.4032,0.0306,,2633,None,No,No
+3M,Month FE + Firm Controls,-0.0504,0.0056,-9.068,0.0,***,,0.2539,0.0355,2633,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
+3M,Two-Way FE (Firm + Month FE) + Controls,-0.1201,0.0295,-4.075,0.0006,***,,0.2976,0.0865,2633,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,Yes
+3M,Non-Overlapping Robustness (Quarterly (Mar/Jun/Sep/Dec)),-0.0406,0.0096,-4.246,0.0,***,1.3363,0.032,,880,None (Non-Overlapping),No,No
+3M,Non-Overlapping + Month FE + Controls (Quarterly (Mar/Jun/Sep/Dec)),-0.0525,0.0079,-6.614,0.0,***,,0.2364,0.0413,880,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
+6M,Pooled OLS (Firm-Clustered SE),-0.0772,0.0166,-4.645,0.0,***,2.2171,0.0644,,2573,None,No,No
+6M,Month FE + Firm Controls,-0.0899,0.009,-9.988,0.0,***,,0.3079,0.0717,2573,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
+6M,Two-Way FE (Firm + Month FE) + Controls,-0.1958,0.0413,-4.747,0.0001,***,,0.3855,0.1586,2573,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,Yes
+6M,Non-Overlapping Robustness (Semi-Annual (Jun/Dec)),-0.0742,0.0229,-3.247,0.0012,***,2.3284,0.0619,,431,None (Non-Overlapping),No,No
+6M,Non-Overlapping + Month FE + Controls (Semi-Annual (Jun/Dec)),-0.08,0.0215,-3.725,0.0014,***,,0.2597,0.0638,431,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No

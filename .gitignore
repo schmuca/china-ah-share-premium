@@ -1,0 +1,14 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw cached downloads (regenerated via scripts/01_fetch_data.py)
+data/raw/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
