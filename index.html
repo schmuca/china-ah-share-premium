@@ -10,7 +10,6 @@
     :root {
       --navy: #0f2537;
       --navy-mid: #1a3a54;
-      --navy-soft: #284b68;
       --gold: #c89b3c;
       --bg: #f3f6f9;
       --surface: #ffffff;
@@ -43,17 +42,13 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Header */
     .site-header {
       background: linear-gradient(135deg, var(--navy) 0%, #15334a 100%);
       color: #ffffff;
       border-bottom: 3px solid var(--gold);
       padding: 22px 28px 18px;
     }
-    .header-inner {
-      max-width: 1380px;
-      margin: 0 auto;
-    }
+    .header-inner { max-width: 1380px; margin: 0 auto; }
     .header-top {
       display: flex;
       justify-content: space-between;
@@ -77,11 +72,7 @@
       line-height: 1.25;
       color: #ffffff;
     }
-    .subtitle {
-      font-size: 13px;
-      color: #cbd5e1;
-      margin-top: 5px;
-    }
+    .subtitle { font-size: 13px; color: #cbd5e1; margin-top: 5px; }
     .offline-pill {
       display: inline-flex;
       align-items: center;
@@ -95,19 +86,9 @@
       font-weight: 500;
       white-space: nowrap;
     }
-    .offline-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #34d399;
-      display: inline-block;
-    }
+    .offline-dot { width: 7px; height: 7px; border-radius: 50%; background: #34d399; display: inline-block; }
 
-    /* Collapsible Methodology Bar */
-    .method-bar {
-      max-width: 1380px;
-      margin: 14px auto 0;
-    }
+    .method-bar { max-width: 1380px; margin: 14px auto 0; }
     .method-bar details {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -126,15 +107,8 @@
       align-items: center;
       gap: 8px;
     }
-    .method-bar summary::before {
-      content: "▸";
-      color: var(--gold);
-      font-size: 12px;
-      transition: transform 0.15s ease;
-    }
-    .method-bar details[open] summary::before {
-      transform: rotate(90deg);
-    }
+    .method-bar summary::before { content: "▸"; color: var(--gold); font-size: 12px; transition: transform 0.15s ease; }
+    .method-bar details[open] summary::before { transform: rotate(90deg); }
     .method-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -147,14 +121,61 @@
     }
     .method-grid strong { color: #ffffff; }
 
-    /* Main Container */
-    .container {
-      max-width: 1380px;
-      margin: 0 auto;
-      padding: 18px 28px 36px;
+    details.caveats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 13px 18px;
+      margin-top: 16px;
+      box-shadow: var(--shadow);
+    }
+    details.caveats-card summary {
+      cursor: pointer;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      list-style: none;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    details.caveats-card summary::-webkit-details-marker { display: none; }
+    details.caveats-card summary::before {
+      content: "▸";
+      color: var(--gold);
+      font-size: 13px;
+      transition: transform 0.15s ease;
+    }
+    details.caveats-card[open] summary::before { transform: rotate(90deg); }
+    .caveats-hint {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-left: auto;
+    }
+    .caveats-list {
+      margin: 12px 0 2px;
+      padding: 12px 0 0 18px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      gap: 8px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .caveats-list li strong { color: var(--navy); }
+    .caveats-list code {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
     }
 
-    /* KPI Strip */
+    .container { max-width: 1380px; margin: 0 auto; padding: 18px 28px 36px; }
+
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -188,13 +209,8 @@
       font-variant-numeric: tabular-nums;
       line-height: 1.2;
     }
-    .kpi-sub {
-      font-size: 11.5px;
-      color: var(--text-light);
-      margin-top: 4px;
-    }
+    .kpi-sub { font-size: 11.5px; color: var(--text-light); margin-top: 4px; }
 
-    /* Tabs Navigation */
     .tabs-nav {
       display: flex;
       gap: 6px;
@@ -217,10 +233,7 @@
       margin-bottom: -2px;
       transition: background 0.15s, color 0.15s;
     }
-    .tab-btn:hover {
-      background: #e9eff5;
-      color: var(--navy);
-    }
+    .tab-btn:hover { background: #e9eff5; color: var(--navy); }
     .tab-btn.active {
       background: var(--surface);
       color: var(--navy);
@@ -238,15 +251,11 @@
       border-radius: 4px;
       margin-right: 6px;
     }
-    .tab-btn.active .tab-num {
-      background: var(--navy);
-      color: #ffffff;
-    }
+    .tab-btn.active .tab-num { background: var(--navy); color: #ffffff; }
 
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
-    /* Cards & Callouts */
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -265,17 +274,8 @@
       padding-bottom: 10px;
       border-bottom: 1px solid #edf2f7;
     }
-    .card-title {
-      font-family: var(--font-serif);
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--navy);
-    }
-    .card-subtitle {
-      font-size: 12px;
-      color: var(--text-light);
-      margin-top: 2px;
-    }
+    .card-title { font-family: var(--font-serif); font-size: 16px; font-weight: 700; color: var(--navy); }
+    .card-subtitle { font-size: 12px; color: var(--text-light); margin-top: 2px; }
 
     .takeaway-box {
       background: #f0f5fa;
@@ -311,13 +311,7 @@
       color: #4a3a14;
     }
 
-    /* Controls / Pills */
-    .controls-row {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .controls-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
     .control-group {
       display: inline-flex;
       align-items: center;
@@ -326,6 +320,7 @@
       border: 1px solid var(--border);
       padding: 3px;
       border-radius: 6px;
+      flex-wrap: wrap;
     }
     .pill-btn {
       appearance: none;
@@ -374,34 +369,15 @@
       transition: all 0.12s;
     }
     .event-chip:hover { border-color: var(--navy); color: var(--navy); }
-    .event-chip.active {
-      background: #e8f1f8;
-      border-color: var(--blue);
-      color: var(--navy);
-    }
+    .event-chip.active { background: #e8f1f8; border-color: var(--blue); color: var(--navy); }
 
-    /* Charts */
     .chart-box { width: 100%; height: 420px; }
     .chart-box-sm { width: 100%; height: 290px; }
-    .chart-box-md { width: 100%; height: 360px; }
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
+    .chart-box-md { width: 100%; height: 365px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
-    /* Tables */
-    .table-wrap {
-      overflow-x: auto;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-    table.data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-      background: var(--surface);
-    }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: var(--surface); }
     table.data-table th {
       background: #edf2f7;
       color: var(--navy);
@@ -419,34 +395,16 @@
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
     }
-    table.data-table td {
-      padding: 8px 10px;
-      border-bottom: 1px solid #edf2f7;
-      white-space: nowrap;
-    }
+    table.data-table td { padding: 8px 10px; border-bottom: 1px solid #edf2f7; white-space: nowrap; }
     table.data-table tbody tr.clickable { cursor: pointer; }
     table.data-table tbody tr.clickable:hover { background: #f1f6fb; }
-    table.data-table tbody tr.selected {
-      background: #dcebf7 !important;
-      font-weight: 600;
-    }
-    .sort-arrow {
-      font-size: 10px;
-      color: var(--text-light);
-      margin-left: 4px;
-    }
-    .sector-badge {
-      display: inline-block;
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 600;
-    }
+    table.data-table tbody tr.selected { background: #dcebf7 !important; font-weight: 600; }
+    .sort-arrow { font-size: 10px; color: var(--text-light); margin-left: 4px; }
+    .sector-badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; }
     .sec-fin { background: #e0f2fe; color: #075985; }
     .sec-eng { background: #ffedd5; color: #9a3412; }
     .sec-tech { background: #fce7f3; color: #831843; }
 
-    /* Stock Quirk Banner */
     .stock-banner {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -460,102 +418,54 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .stock-banner h3 {
-      font-family: var(--font-serif);
-      font-size: 17px;
-      color: var(--navy);
-      margin-bottom: 3px;
-    }
-    .stock-quirk {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      max-width: 820px;
-    }
-    .stock-mini-stats {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .mini-stat {
-      text-align: right;
-    }
+    .stock-banner h3 { font-family: var(--font-serif); font-size: 17px; color: var(--navy); margin-bottom: 3px; }
+    .stock-quirk { font-size: 12.5px; color: var(--text-muted); max-width: 820px; }
+    .stock-mini-stats { display: flex; gap: 14px; flex-wrap: wrap; }
+    .mini-stat { text-align: right; }
     .mini-stat .ml { font-size: 10.5px; text-transform: uppercase; color: var(--text-light); font-weight: 700; }
     .mini-stat .mv { font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--navy); }
 
-    /* Academic Regression Table */
-    table.reg-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-    }
+    table.reg-table { width: 100%; border-collapse: collapse; font-size: 12.2px; }
     table.reg-table th {
       background: #f1f5f9;
       color: var(--navy);
-      padding: 9px 12px;
+      padding: 9px 10px;
       border-top: 2px solid var(--navy);
       border-bottom: 1.5px solid var(--navy);
       text-align: right;
       font-weight: 700;
     }
-    table.reg-table th:first-child, table.reg-table td:first-child {
-      text-align: left;
-    }
+    table.reg-table th:first-child, table.reg-table td:first-child { text-align: left; }
     table.reg-table td {
-      padding: 7px 12px;
+      padding: 7px 10px;
       border-bottom: 1px solid #edf2f7;
       text-align: right;
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
       vertical-align: top;
     }
-    table.reg-table td:first-child {
-      font-family: var(--font-sans);
-      font-weight: 500;
-      color: var(--text);
-    }
-    table.reg-table tr.summary-row td {
-      background: #f8fafc;
-      font-weight: 600;
-      border-top: 1px solid var(--border-strong);
-    }
-    table.reg-table tr.summary-row:last-child td {
-      border-bottom: 2px solid var(--navy);
-    }
-    .se-line {
-      display: block;
-      font-size: 11px;
-      color: var(--text-light);
-      margin-top: 1px;
-    }
+    table.reg-table td:first-child { font-family: var(--font-sans); font-weight: 500; color: var(--text); }
+    table.reg-table tr.summary-row td { background: #f8fafc; font-weight: 600; border-top: 1px solid var(--border-strong); }
+    table.reg-table tr.summary-row:last-child td { border-bottom: 2px solid var(--navy); }
+    .se-line { display: block; font-size: 10.8px; color: var(--text-light); margin-top: 1px; }
+    .dk-line { display: block; font-size: 10.8px; color: var(--blue); margin-top: 1px; }
     .stars { color: var(--amber); font-weight: 700; }
-    .table-footnote {
-      font-size: 11.5px;
-      color: var(--text-light);
-      margin-top: 8px;
-    }
-    .vif-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-    .vif-badge {
+    .stars-dk { color: var(--blue); font-weight: 700; }
+    .table-footnote { font-size: 11.5px; color: var(--text-light); margin-top: 8px; }
+    .badge-strip { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; align-items: center; }
+    .diag-badge {
       background: #f1f5f9;
       border: 1px solid var(--border);
       border-radius: 5px;
       padding: 4px 8px;
-      font-size: 11.5px;
+      font-size: 11.2px;
       font-family: var(--font-mono);
       color: var(--navy);
     }
+    .diag-badge.unitroot { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .diag-badge.stationary { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
 
-    /* Tab 4 Simulator Layout */
-    .sim-layout {
-      display: grid;
-      grid-template-columns: 370px 1fr;
-      gap: 18px;
-      align-items: start;
-    }
+    .sim-layout { display: grid; grid-template-columns: 370px 1fr; gap: 18px; align-items: start; }
     .form-field { margin-bottom: 13px; }
     .form-field label {
       display: flex;
@@ -566,14 +476,8 @@
       color: var(--navy);
       margin-bottom: 4px;
     }
-    .form-field label .val-readout {
-      font-family: var(--font-mono);
-      color: var(--blue);
-      font-size: 12.5px;
-    }
-    .form-field select,
-    .form-field input[type="number"],
-    .search-input {
+    .form-field label .val-readout { font-family: var(--font-mono); color: var(--blue); font-size: 12.5px; }
+    .form-field select, .form-field input[type="number"], .search-input {
       width: 100%;
       padding: 7px 10px;
       border: 1px solid var(--border-strong);
@@ -584,20 +488,9 @@
       background: #ffffff;
     }
     .search-input { width: 210px; padding: 5px 10px; font-size: 12.5px; }
-    .form-field input[type="range"] {
-      width: 100%;
-      accent-color: var(--navy);
-      cursor: pointer;
-    }
-    .form-field input[type="range"]:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
-    .radio-stack {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 6px;
-    }
+    .form-field input[type="range"] { width: 100%; accent-color: var(--navy); cursor: pointer; }
+    .form-field input[type="range"]:disabled { opacity: 0.45; cursor: not-allowed; }
+    .radio-stack { display: grid; grid-template-columns: 1fr; gap: 6px; }
     .radio-option {
       display: flex;
       align-items: flex-start;
@@ -609,19 +502,11 @@
       background: var(--surface-alt);
       font-size: 12.5px;
     }
-    .radio-option.selected {
-      background: #e8f1f8;
-      border-color: var(--blue);
-    }
+    .radio-option.selected { background: #e8f1f8; border-color: var(--blue); }
     .radio-option input { margin-top: 3px; accent-color: var(--navy); }
     .radio-option small { display: block; color: var(--text-light); font-size: 11px; margin-top: 2px; }
 
-    .barrier-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .barrier-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
     .barrier-badge {
       display: inline-flex;
       align-items: center;
@@ -634,31 +519,16 @@
       font-size: 11.5px;
       font-weight: 600;
     }
-    .barrier-badge.warn {
-      background: #fffbeb;
-      border-color: #fde68a;
-      color: #92400e;
-    }
+    .barrier-badge.warn { background: #fffbeb; border-color: #fde68a; color: #92400e; }
 
-    .sim-kpis {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-    .sim-kpi {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 10px 12px;
-    }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+    .sim-kpi { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
     .sim-kpi .sk-l { font-size: 10.5px; text-transform: uppercase; font-weight: 700; color: var(--text-muted); }
     .sim-kpi .sk-v { font-family: var(--font-mono); font-size: 17px; font-weight: 700; color: var(--navy); margin-top: 2px; }
     .sim-kpi .sk-s { font-size: 11px; color: var(--text-light); }
     .pos { color: var(--teal) !important; }
     .neg { color: var(--red) !important; }
 
-    /* Footer */
     .site-footer {
       max-width: 1380px;
       margin: 8px auto 0;
@@ -690,36 +560,35 @@
 </head>
 <body>
 
-  <!-- TOP INSTITUTIONAL HEADER -->
   <header class="site-header">
     <div class="header-inner">
       <div class="header-top">
         <div>
           <div class="eyebrow">Institutional Research Dashboard · Dual-Listed China Equities (2015–2026)</div>
           <h1>One Company, Two Prices: Decomposing China's Persistent A–H Share Premium (2015–2026)</h1>
-          <div class="subtitle">China's Financial Markets — Empirical Research Dashboard (2015–2026)</div>
+          <div class="subtitle">China's Financial Markets — Individual Final Project (Track B) | Luca Rehak (26929007)</div>
         </div>
         <div class="offline-pill">
           <span class="offline-dot"></span>
-          100% Offline Bundle · Local Plotly + Pre-Computed Data
+          100% Offline Bundle · Local Plotly + Audited Data
         </div>
       </div>
 
       <div class="method-bar">
         <details>
-          <summary>How to Use &amp; Methodology Note (Split-Adjusted Close, Inner-Joined Calendar &amp; Anti-Endogeneity Design)</summary>
+          <summary>How to Use &amp; Methodology Note (FX Spike Filter, Prior-Year Dividends, Class-Normalized Turnover &amp; Driscoll–Kraay SEs)</summary>
           <div class="method-grid">
             <div>
-              <strong>1. Split-Adjusted Close (No Dividend Distortion):</strong> All 20 A–H pairs are pulled with <code>auto_adjust=False</code> using split-adjusted <code>Close</code> (never <code>Adj Close</code>), avoiding asymmetric CNY vs. HKD dividend back-adjustment bias in historical A–H ratios.
+              <strong>1. Split-Adjusted Close &amp; FX Spike Filter:</strong> All 20 A–H pairs use <code>auto_adjust=False</code> split-adjusted <code>Close</code> inner-joined on simultaneous Mainland/HK trading dates. A 5-day local-median spike filter (excluding day <em>t</em>, &gt;1.5% deviation) isolates and linearly interpolates 8 single-day Yahoo <code>CNYHKD=X</code> bad ticks (including <code>2016-12-06</code>).
             </div>
             <div>
-              <strong>2. Holiday Inner-Join &amp; Dividend Audit:</strong> Each pair is strictly inner-joined on simultaneous Mainland, Hong Kong, and <code>CNYHKD=X</code> trading dates (removing ~206 mismatch days/pair). Time-varying <code>DivYield_H</code> is built from verified HKD cash dividend history (2014–2026), resolving Yahoo Finance's CNY-vs-HKD <code>trailingAnnualDividendYield</code> bug.
+              <strong>2. Prior-Year HKD Dividends &amp; Class Turnover:</strong> Regressions use prior completed calendar-year HKD dividends divided by <code>Close_H<sub>t-1</sub></code> (eliminating rolling-window calendar drift and Yahoo's CNY-vs-HKD bug) and class-specific share-normalized turnover <code>ln((Vol_A/Shares_A)/(Vol_H/Shares_H))</code>.
             </div>
             <div>
-              <strong>3. Bulletproof Econometrics:</strong> Panel regressions (<code>N = 2,673</code> firm-months, firm-clustered SEs) use pure price-free share volume <code>log(Vol_A / Vol_H)</code> and <code>t-1</code> lagged firm size &amp; dividend yields to eliminate mechanical price endogeneity, alongside a Newey-West HAC macro model and non-overlapping 3M/6M return-predictability tests.
+              <strong>3. Anti-Endogeneity &amp; Dual SEs:</strong> Models 1–3 use static total market cap (zero time-series <code>P_H</code> feedback); Model 4 omits size under Firm FE. Both Firm-Clustered (20 clusters) and Driscoll–Kraay (1998, Bartlett <em>L</em>=4) SEs are reported alongside ADF stationarity tests and Levels vs. First-Differences macro HAC regressions.
             </div>
             <div>
-              <strong>4. Offline Reproducibility:</strong> Open <code>index.html</code> directly via <code>file:///</code> with zero internet access. Charts render via bundled <code>assets/plotly.min.js</code> and pre-computed <code>data.js</code> exported by <code>scripts/01_fetch_data.py</code> and <code>scripts/02_analyze.py</code>.
+              <strong>4. Sample Caveat &amp; Offline Reproducibility:</strong> The universe comprises 20 hand-selected liquid large-cap pairs out of 150+ dual-listed A+H firms. Open <code>index.html</code> directly via <code>file:///</code> with zero internet access using bundled <code>assets/plotly.min.js</code> and <code>data.js</code>.
             </div>
           </div>
         </details>
@@ -746,13 +615,12 @@
         <div class="kpi-sub" id="kpi-spread-sub">Loading...</div>
       </div>
       <div class="kpi-card accent-teal">
-        <div class="kpi-label">6M Return Reversion (D10 – D1)</div>
+        <div class="kpi-label">6M Spread Convergence (D10 – D1)</div>
         <div class="kpi-value" id="kpi-reversion">--</div>
         <div class="kpi-sub" id="kpi-reversion-sub">Loading...</div>
       </div>
     </section>
 
-    <!-- 4 INTERACTIVE TABS -->
     <nav class="tabs-nav" role="tablist">
       <button class="tab-btn active" data-tab="tab1" role="tab" aria-selected="true">
         <span class="tab-num">1</span>Market Overview &amp; Macro Regimes
@@ -768,20 +636,15 @@
       </button>
     </nav>
 
-    <!-- =================================================================== -->
-    <!-- TAB 1: MARKET OVERVIEW & MACRO REGIMES                              -->
-    <!-- =================================================================== -->
+    <!-- TAB 1 -->
     <section id="tab1" class="tab-panel active">
-      <div class="takeaway-box">
-        <strong class="tag">Analytical Takeaway</strong>
-        Despite twelve years of Stock Connect integration, our 20-stock Value-Weighted A–H Premium averages <strong>28.08%</strong> (Equal-Weighted <strong>40.16%</strong>) and stands at <strong>38.98%</strong> on 15 Dec 2026—extending Carpenter, Lu &amp; Whitelaw's (2021) finding that market segmentation persists structurally. Dispersion is sharply stratified by sector (Tech/Auto/Consumer averaging <strong>57.8%</strong> vs. Financials <strong>21.8%</strong>), and macro rate divergence matters: in our Newey-West HAC time-series regression, every +1pp widening in the US–China 10Y yield spread lifts the aggregate VW premium by <strong>+1.64pp</strong> (<em>p</em> = 0.058*).
-      </div>
+      <div class="takeaway-box" id="t1-takeaway">Loading analytical takeaway...</div>
 
       <div class="card">
         <div class="card-header">
           <div>
             <div class="card-title">Daily A–H Share Premium Index &amp; Sector Sub-Indices (2015–2026)</div>
-            <div class="card-subtitle">Split-adjusted Close converted via daily CNY/HKD · Inner-joined trading dates (2,818 observations)</div>
+            <div class="card-subtitle" id="t1-main-sub">Split-adjusted Close with spike-filtered CNY/HKD · Inner-joined trading dates</div>
           </div>
           <div class="controls-row">
             <div class="control-group" id="t1-weight-group">
@@ -799,7 +662,6 @@
 
         <div class="event-bar" id="t1-events-bar">
           <span class="event-bar-label">Regime Overlays:</span>
-          <!-- populated dynamically -->
         </div>
 
         <div id="chart-t1-main" class="chart-box"></div>
@@ -808,28 +670,23 @@
       <div class="card">
         <div class="card-header">
           <div>
-            <div class="card-title">Macro Discount-Rate Divergence: Monthly VW A–H Premium vs. US–China 10Y Yield Spread</div>
-            <div class="card-subtitle">Dual-axis comparison (144 months) · Newey-West HAC slope on Yield Spread = +1.64pp (t = 1.90, p = 0.058*); Market Rel. Volume = +6.28pp (p = 0.038**)</div>
+            <div class="card-title">Macro Co-Movement: Monthly VW A–H Premium vs. US–China 10Y Yield Spread</div>
+            <div class="card-subtitle" id="t1-macro-sub">Loading macro diagnostics...</div>
           </div>
         </div>
         <div id="chart-t1-macro" class="chart-box-sm"></div>
       </div>
     </section>
 
-    <!-- =================================================================== -->
-    <!-- TAB 2: STOCK-BY-STOCK EXPLORER                                      -->
-    <!-- =================================================================== -->
+    <!-- TAB 2 -->
     <section id="tab2" class="tab-panel">
-      <div class="takeaway-box">
-        <strong class="tag">Analytical Takeaway</strong>
-        Firm-level heterogeneity accounts for over half of total variation in A–H premia (Firm FE raises panel <em>R</em>² from <strong>0.288</strong> to <strong>0.709</strong>): mega-cap state banks with deep offshore institutional liquidity (ICBC, CCB, CMB) trade at single-to-mid-20% premia, whereas onshore retail favorites and STAR-Board tech names (SMIC <strong>173.5%</strong> mean, Great Wall <strong>102.5%</strong>) sustain triple-digit gaps. High-frequency spikes expose microstructure frictions—such as ZTE's <strong>+80.9pp</strong> single-day jump in June 2018 when A-share <code>-10%</code> limit-downs prevented repricing alongside Hong Kong, and Shenhua's recurring June/July staggered ex-dividend jumps.
-      </div>
+      <div class="takeaway-box" id="t2-takeaway">Loading analytical takeaway...</div>
 
       <div class="card">
         <div class="card-header">
           <div>
             <div class="card-title">Selected Pair Deep-Dive</div>
-            <div class="card-subtitle">Click any row in the 20-stock table below to inspect its HKD-converted dual prices and historical premium band</div>
+            <div class="card-subtitle">Click any row in the 20-stock table below to inspect its HKD-converted dual prices and cleaned historical premium band</div>
           </div>
         </div>
 
@@ -842,20 +699,16 @@
         </div>
 
         <div class="two-col">
-          <div>
-            <div id="chart-t2-prices" class="chart-box-md"></div>
-          </div>
-          <div>
-            <div id="chart-t2-premium" class="chart-box-md"></div>
-          </div>
+          <div><div id="chart-t2-prices" class="chart-box-md"></div></div>
+          <div><div id="chart-t2-premium" class="chart-box-md"></div></div>
         </div>
       </div>
 
       <div class="card">
         <div class="card-header">
           <div>
-            <div class="card-title">20 Dual-Listed A–H Pairs Universe (Click Column Headers to Sort, Click Any Row to Inspect)</div>
-            <div class="card-subtitle">All figures as of 2026-12-15 · TTM H-Div Yield audited from HKD cash dividend history</div>
+            <div class="card-title">20 Dual-Listed A–H Pairs Universe (Click Headers to Sort, Click Any Row to Inspect)</div>
+            <div class="card-subtitle" id="t2-table-sub">Daily closes as of 2026-12-15 · Verified HKD cash dividends (regressions use prior-calendar-year lagged yield)</div>
           </div>
           <div class="controls-row">
             <div class="control-group" id="t2-sector-filter">
@@ -880,7 +733,7 @@
                 <th class="sortable num" data-key="latest_premium">Latest Prem % <span class="sort-arrow"></span></th>
                 <th class="sortable num" data-key="mean_premium">12Y Mean % <span class="sort-arrow"></span></th>
                 <th class="sortable num" data-key="latest_mcap_hkd_bn">MCap (HKD Bn) <span class="sort-arrow"></span></th>
-                <th class="sortable num" data-key="latest_div_yield_h">TTM H-Div % <span class="sort-arrow"></span></th>
+                <th class="sortable num" data-key="latest_div_yield_h">2026 H-Div % <span class="sort-arrow"></span></th>
               </tr>
             </thead>
             <tbody id="t2-stocks-tbody"></tbody>
@@ -889,21 +742,16 @@
       </div>
     </section>
 
-    <!-- =================================================================== -->
-    <!-- TAB 3: ECONOMETRIC DECOMPOSER & RETURN PREDICTABILITY               -->
-    <!-- =================================================================== -->
+    <!-- TAB 3 -->
     <section id="tab3" class="tab-panel">
-      <div class="takeaway-box">
-        <strong class="tag">Analytical Takeaway</strong>
-        After removing mechanical price endogeneity via price-free share volume and <code>t-1</code> lagged firm size, lagged Market Cap is the dominant structural driver of A–H premia across every panel specification (<strong>-17.0pp to -19.3pp</strong> per log-unit, <em>p</em> &lt; 0.004***), consistent with Carpenter &amp; Whitelaw (2017) on institutional size preferences. Extending Allen, Qian, Shan &amp; Zhu (2023) through Dec 2026, month-end A–H premia strongly predict subsequent total-return mean reversion across all 10 specifications—including strictly non-overlapping quarterly (<em>p</em> &lt; 0.0001***) and semi-annual (<em>p</em> = 0.0012***) windows—with top-decile premium stocks underperforming bottom-decile pairs by <strong>-12.61pp</strong> over 6 months.
-      </div>
+      <div class="takeaway-box" id="t3-takeaway">Loading analytical takeaway...</div>
 
       <div class="two-col">
         <div class="card">
           <div class="card-header">
             <div>
-              <div class="card-title">Cross-Sectional Size Effect: Mean Premium vs. Log Market Cap</div>
-              <div class="card-subtitle">20 firms (2015–2026 means) · Colored by sector with fitted cross-sectional OLS trendline</div>
+              <div class="card-title">Cross-Sectional Size Gradient: Mean Premium vs. Static Log Market Cap</div>
+              <div class="card-subtitle">20 liquid large-cap pairs (2015–2026 monthly means) · Static total equity market cap (HKD Bn) with cross-sectional OLS fit</div>
             </div>
           </div>
           <div id="chart-t3-scatter" class="chart-box-md"></div>
@@ -913,7 +761,7 @@
           <div class="card-header">
             <div>
               <div class="card-title">Forward A-minus-H Total Return by Premium Decile (HKD, Incl. Dividends)</div>
-              <div class="card-subtitle">D10 – D1 Reversion: <strong>-6.44pp</strong> (3M) and <strong>-12.61pp</strong> (6M) · Monotonic H-share outperformance at high premia</div>
+              <div class="card-subtitle" id="t3-deciles-sub">Loading decile spreads...</div>
             </div>
           </div>
           <div id="chart-t3-deciles" class="chart-box-md"></div>
@@ -923,44 +771,45 @@
       <div class="card">
         <div class="card-header">
           <div>
-            <div class="card-title">Academic Regression Tables &amp; Diagnostics</div>
-            <div class="card-subtitle">Toggle between Nested Panel OLS, Market-Level HAC Time-Series, and Forward Return Predictability</div>
+            <div class="card-title">Academic Regression Tables &amp; Stationarity Diagnostics</div>
+            <div class="card-subtitle">Toggle between Nested Panel OLS (Dual SEs), Macro Levels vs. First Differences (+ ADF), and Spread Convergence Tests</div>
           </div>
           <div class="control-group" id="t3-panel-toggle">
             <button class="pill-btn active" data-panel="panelA">Panel A: Nested Panel OLS (Models 1–4)</button>
-            <button class="pill-btn" data-panel="panelB">Panel B: Macro Time-Series (HAC)</button>
-            <button class="pill-btn" data-panel="panelC">Panel C: Return Predictability (10 Specs)</button>
+            <button class="pill-btn" data-panel="panelB">Panel B: Macro HAC (Levels vs. Δ + ADF)</button>
+            <button class="pill-btn" data-panel="panelC">Panel C: Spread Convergence (10 Specs)</button>
           </div>
         </div>
 
         <div id="t3-reg-container"></div>
 
-        <div class="robustness-box">
-          <strong>Methodological Robustness Note:</strong>
-          (1) <em>Price-Free Volume:</em> Replacing value-turnover ratios with pure share volume <code>log(Sum_Vol_A / Sum_Vol_H)</code> strips <code>(P_A × FX) / P_H</code> out of the regressor, exposing why earlier within-firm value-turnover significance was partly mechanical while aggregate market volume remains significant in the Newey-West HAC regression (+6.28pp, <em>p</em> = 0.038**).
-          (2) <em>Lagged Firm Controls:</em> Lagging <code>Log_MarketCap_HKD</code> and <code>DivYield_H</code> by <code>t-1</code> eliminates contemporaneous <code>P_H</code> denominator feedback.
-          (3) <em>Dividend Currency Audit:</em> Verified HKD cash dividends match Yahoo's HKD yield within 0.28pp for 19/20 stocks, avoiding Yahoo's CNY-vs-HKD mismatch on <code>trailingAnnualDividendYield</code>.
-          (4) <em>Zero Multicollinearity:</em> All Model 3 VIFs are &le; 3.00.
-        </div>
+        <div class="robustness-box" id="t3-robustness-note">Loading methodological notes...</div>
       </div>
+
+      <details class="caveats-card" id="t3-caveats-details">
+        <summary>
+          Scope &amp; Methodological Caveats
+          <span class="caveats-hint">Click to expand 5 analytical boundaries</span>
+        </summary>
+        <ul class="caveats-list" id="t3-caveats-list">
+          <li>Loading methodological caveats...</li>
+        </ul>
+      </details>
     </section>
 
-    <!-- =================================================================== -->
-    <!-- TAB 4: FRICTION SIMULATOR                                           -->
-    <!-- =================================================================== -->
+    <!-- TAB 4 -->
     <section id="tab4" class="tab-panel">
       <div class="takeaway-box">
         <strong class="tag">Analytical Takeaway</strong>
-        Even though high A–H premia forecast statistically significant 6-month mean reversion, arbitrageurs cannot force parity because A-shares (settled in Mainland CSDC) and H-shares (settled in Hong Kong CCASS) are strictly <strong>non-fungible</strong>—no investor can convert an H-share into an A-share to lock in a riskless spread. In practice, Mainland retail investors face a <strong>RMB 500,000</strong> Southbound account gate, a <strong>20% H-share dividend withholding tax</strong> (vs. 0% on A-shares held &gt;1 year), and zero A-share shorting access, while foreign institutions face steep A-share borrow fees (typically 6–12% p.a.), FX exposure, and Shleifer–Vishny convergence drawdown risk.
+        Even though extreme A–H premia exhibit statistically significant 3M and 6M spread convergence, arbitrageurs cannot force parity because A-shares (Mainland CSDC) and H-shares (Hong Kong CCASS) are strictly <strong>non-fungible</strong>—preventing cross-border conversion. Mainland retail investors face a <strong>RMB 500,000</strong> Southbound account threshold, an asymmetric <strong>20% H-share dividend withholding tax</strong> (vs. 0% on A-shares held &gt;1 year), and no shorting access, while foreign institutions face costly A-share borrow fees, FX drift, and Shleifer–Vishny (1997) convergence drawdown risk. <em>Note: Tax rates, borrow fees, trading costs, and convergence paths below are stylized institutional benchmarks for sensitivity analysis rather than live prime-brokerage quotes.</em>
       </div>
 
       <div class="sim-layout">
-        <!-- LEFT CONTROLS -->
         <div class="card">
           <div class="card-header">
             <div>
-              <div class="card-title">Trade &amp; Friction Parameters</div>
-              <div class="card-subtitle">Select any dual-listed pair and adjust real-world institutional constraints</div>
+              <div class="card-title">Trade &amp; Friction Parameters (Stylized Benchmarks)</div>
+              <div class="card-subtitle">Stock prices, premia, and dividend yields auto-populate from audited 2026-12-15 data</div>
             </div>
           </div>
 
@@ -977,14 +826,14 @@
                 <input type="radio" name="invType" value="mainland" checked />
                 <span>
                   <strong>Mainland Retail (Southbound Connect)</strong>
-                  <small>Buy cheaper H-share instead of A-share · 20% H-div tax (vs 0% A &gt;1yr) · Cannot short A-shares · RMB 500k gate</small>
+                  <small>Long H-share vs. A-share benchmark · 20% H-div tax (vs. 0% A &gt;1yr) · Shorting prohibited · RMB 500k gate</small>
                 </span>
               </label>
               <label class="radio-option" data-inv="foreign">
                 <input type="radio" name="invType" value="foreign" />
                 <span>
                   <strong>Foreign Institutional (Long H / Short A)</strong>
-                  <small>Market-neutral pairs trade via QFII/Connect · Pays A-share borrow fee + 10% H-div tax + 2-leg costs + margin risk</small>
+                  <small>Stylized market-neutral pairs trade · Pays A-share borrow fee + 10% H-div tax + 2-leg costs + margin risk</small>
                 </span>
               </label>
             </div>
@@ -1008,7 +857,7 @@
 
           <div class="form-field">
             <label for="sim-borrow">
-              <span>Annualized A-Share Short Borrow Fee</span>
+              <span>Annualized A-Share Short Borrow Fee (Stylized)</span>
               <span class="val-readout" id="sim-borrow-label">N/A (Mainland Retail)</span>
             </label>
             <input type="range" id="sim-borrow" min="1" max="20" step="0.5" value="8" disabled />
@@ -1031,12 +880,11 @@
           </div>
         </div>
 
-        <!-- RIGHT WATERFALL & BREAKDOWN -->
         <div class="card">
           <div class="card-header">
             <div>
               <div class="card-title">Arbitrage Friction Waterfall: Gross Theoretical Parity vs. Net Realized P&amp;L</div>
-              <div class="card-subtitle">Quantifying why non-fungibility, dividend taxes, borrow costs, and partial convergence erode the headline A–H spread</div>
+              <div class="card-subtitle">Stylized institutional benchmark decomposition illustrating why non-fungibility and holding costs erode headline spreads</div>
             </div>
           </div>
 
@@ -1071,7 +919,7 @@
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>P&amp;L Component</th>
+                  <th>P&amp;L Component (Stylized Benchmark)</th>
                   <th>Institutional Mechanism / Rule</th>
                   <th class="num">Impact (HKD)</th>
                   <th class="num">% of Capital</th>
@@ -1085,18 +933,17 @@
     </section>
   </main>
 
-  <!-- FOOTER WITH EXPLICIT DATA & SYLLABUS CITATIONS -->
   <footer class="site-footer">
     <div>
-      <h4>Data Sources &amp; Reproducibility (2015-01-01 to 2026-12-15)</h4>
-      <p><strong>Equity Prices, Volumes &amp; Dividends:</strong> Yahoo Finance (<code>yfinance</code>, <code>auto_adjust=False</code>, split-adjusted <code>Close</code> &amp; HKD-verified cash dividend history since 2014-01-01 across 20 dual-listed A–H pairs).</p>
-      <p><strong>FX &amp; Sovereign 10Y Yields:</strong> Yahoo Finance <code>CNYHKD=X</code>; China 10Y Government Bond Yield via ChinaBond benchmark / Eastmoney Datacenter (<code>RPTA_WEB_TREASURYYIELD</code>, field <code>EMM00166466</code>); US 10Y Treasury Yield via Eastmoney Datacenter (<code>EMG00001310</code>, approved fallback after FRED <code>DGS10</code> timeout).</p>
+      <h4>Data Sources &amp; Audits (2015-01-01 to 2026-12-15)</h4>
+      <p><strong>Equities, Volumes &amp; Dividends:</strong> Yahoo Finance (<code>yfinance</code>, <code>auto_adjust=False</code>, split-adjusted <code>Close</code>, distinct class-specific share counts, and HKD cash dividends since 2014-01-01 across 20 liquid large-cap A–H pairs).</p>
+      <p><strong>FX &amp; Sovereign 10Y Yields:</strong> Yahoo Finance <code>CNYHKD=X</code> cleaned via 5-day local-median spike filter (8 single-day bad ticks interpolated); China 10Y CGB yield via ChinaBond / Eastmoney (<code>EMM00166466</code>); US 10Y Treasury yield via Eastmoney (<code>EMG00001310</code>, auditable fallback after FRED <code>DGS10</code> timeouts).</p>
     </div>
     <div>
       <h4>Academic &amp; Syllabus References</h4>
-      <p><strong>Carpenter &amp; Whitelaw (2017):</strong> "The Development of China's Stock Market and Stakes for the Global Economy," <em>Annual Review of Financial Economics</em>, 9, 233–257.</p>
-      <p><strong>Carpenter, Lu &amp; Whitelaw (2021):</strong> "The Real Value of China's Stock Market," <em>Journal of Financial Economics</em>, 139(3), 679–696.</p>
-      <p><strong>Allen, Qian, Shan &amp; Zhu (2023):</strong> "Dissecting the Long-Term Performance of the Chinese Stock Market," <em>Review of Finance</em> (and Shleifer &amp; Vishny 1997 on limits to arbitrage).</p>
+      <p><strong>Allen, Qian &amp; Gu (2017, ARFE); Hu, Pan &amp; Wang (2018, NBER WP):</strong> Institutional architecture of China's equity market and dual-listing segmentation.</p>
+      <p><strong>Carpenter &amp; Whitelaw (2017, ARFE); Carpenter, Lu &amp; Whitelaw (2021, JFE); Mei, Scheinkman &amp; Xiong (2009):</strong> Pricing efficiency, retail speculative trading under short-sale constraints, and discount-rate segmentation.</p>
+      <p><strong>Allen, Qian, Shan &amp; Zhu (2023, JF); Shleifer &amp; Vishny (1997, JF); Driscoll &amp; Kraay (1998, REStat):</strong> Medium-horizon return predictability, limits to arbitrage, and cross-sectionally robust panel inference.</p>
     </div>
   </footer>
 
@@ -1118,91 +965,158 @@
         slate: "#64748b",
         teal: "#0f766e",
         red: "#b91c1c",
-        gold: "#c89b3c",
         grid: "#e6ecf2"
       };
-
       const SECTOR_COLOR = {
         "Financials": COLORS.blue,
         "Energy/Industrials": COLORS.amber,
         "Tech/Auto/Consumer": COLORS.plum
       };
-
       const PLOTLY_CONFIG = {
         responsive: true,
         displaylogo: false,
         modeBarButtonsToRemove: ["lasso2d", "select2d", "autoScale2d"]
       };
-
       const BASE_FONT = {
         family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif',
         size: 12,
         color: "#102a43"
       };
 
-      // Curated firm-specific microstructure quirks for Tab 2
-      const FIRM_QUIRKS = {
-        "ICBC": "Flagship SOE mega-bank (HKD 2.68T MCap) with deep global H-share liquidity and a 4.94% TTM H-dividend yield; 12Y mean premium is a modest 22.7%, making it a core Southbound Connect dividend-yield anchor.",
-        "CCB": "Second-largest state bank (HKD 2.54T MCap); trades closely with ICBC (28.0% 12Y mean). Notice the brief +15.2pp jump on 2023-07-06 driven by staggered H-share vs. A-share ex-dividend timing.",
-        "BOC": "Historically trades at ~30.1% mean premium with 4.86% TTM H-dividend yield. Experienced sharp +18.3pp and +16.4pp daily spread spikes in Jul 2015 during National Team A-share rescue interventions.",
-        "CMB": "Joint-stock retail banking leader with strong offshore institutional ownership; exhibits the lowest 12Y mean A–H premium in the entire 20-stock sample (4.3%, frequently trading at an A-share discount).",
-        "Ping An": "Premier private-sector insurer favored by foreign institutions; 7.5% 12Y mean premium (frequently near parity or A-discount) alongside a 6.33% TTM H-dividend yield.",
-        "CITIC Sec": "High-beta onshore brokerage proxy (38.2% mean premium); spreads surge during domestic A-share retail bull runs (2015 margin boom, Sep 2024 stimulus rally) and compress sharply during bear markets.",
-        "PetroChina": "Classic onshore SOE valuation anchor (63.6% 12Y mean, peaking at 141.0% during the Mar 2020 oil crash) paired with a 6.42% TTM H-share dividend yield.",
-        "Sinopec": "Refining & integrated oil major (29.9% mean, 5.63% TTM H-dividend yield). Our dividend audit caught Yahoo Finance omitting one semi-annual payout in trailingAnnualDividendYield (2.56% vs. true 5.63%).",
-        "Shenhua": "Coal & power cash-cow (32.3% mean, 5.75% TTM H-yield). Textbook illustration of staggered ex-dividend microstructure: H-shares go ex-div in late June (spiking the spread +15–24pp) before A-shares snap back ~2 weeks later in July.",
-        "Zijin": "Global copper/gold miner whose A–H premium compressed dramatically from 150%+ in 2015 down toward single digits/low-teens as offshore institutional coverage and market cap expanded (HKD 655B).",
-        "CRRC": "Born from the 2015 CSR/CNR rail merger (68.9% mean). Witnessed extreme 2015 merger-arbitrage swings (from -25.3% to +182.1%) before settling into a persistent SOE industrial premium.",
-        "Conch Cement": "High-quality cyclical with heavy foreign QFII/Northbound ownership; maintains one of the tightest industrial spreads (10.8% 12Y mean) and periodically trades at an A-share discount.",
-        "Air China": "Never traded at an A-share discount across all 2,818 aligned trading days (Min +18.3%, Mean 61.6%); zero post-2020 cash dividends and high onshore retail participation keep the spread structurally wide.",
-        "BYD": "Global EV champion (27.5% mean, 0.71% H-div yield). High international institutional recognition in Hong Kong keeps its A–H spread far narrower than domestic auto peer Great Wall.",
-        "Great Wall": "Extreme retail/institutional divergence (102.5% 12Y mean): hit a sample-high 310.7% premium on 2022-10-17 during Hong Kong's capitulation selloff while carrying a 6.64% TTM H-dividend yield.",
-        "SMIC": "Dual-listed since its Jul 2020 STAR Market IPO (±20% daily limits vs. Main Board ±10% and zero HK limits). Pays zero cash dividends and carries the widest mean premium (173.5%, peaking at 301.4% in Nov 2024) on domestic semiconductor scarcity.",
-        "ZTE": "Textbook case of asymmetric price-limit rules: on 2018-06-13 (US export ban resumption), HK H-shares repriced ~40% lower in one session while Shenzhen A-shares froze at consecutive -10% limit-downs, causing a +80.9pp single-day spread explosion.",
-        "WuXi AppTec": "Dual-listed since Dec 2018 (7.8% mean premium). Strong global biotech/healthcare institutional sponsorship keeps pricing near parity; brief +16pp spikes in early 2024 reflected US BIOSECURE Act headline risk.",
-        "Haier": "Dual-listed in HK since Dec 2020 (plus Frankfurt D-shares); trades in a tight, stable 12.8% mean range (0.9%–30.2%) supported by global appliance brand recognition and a 4.54% H-dividend yield.",
-        "Tsingtao": "Iconic consumer brewer (35.3% mean, 6.12% TTM H-div yield); displays cyclical spread widening during onshore consumer-staple rallies and swift compression during HK liquidity rebounds."
-      };
-
       const REGIME_DEFS = [
-        { id: "crash2015", label: "Jul 2015: Margin Crash", type: "line", date: "2015-07-08", short: "Jul 2015<br>Margin Crash", active: true },
-        { id: "szconnect", label: "Dec 2016: SZ-HK Connect", type: "line", date: "2016-12-05", short: "Dec 2016<br>SZ-HK Connect", active: true },
-        { id: "zte2018", label: "Jun 2018: ZTE Limit-Down", type: "line", date: "2018-06-13", short: "Jun 2018<br>ZTE Ban", active: true },
-        { id: "fed2022", label: "2022–24: Fed Hike & Yield Divergence", type: "band", x0: "2022-03-16", x1: "2024-09-18", short: "2022–24 Fed Hikes", active: true },
-        { id: "stim2024", label: "Sep–Oct 2024: Stimulus Rally", type: "line", date: "2024-09-24", short: "Sep–Oct 2024<br>Stimulus", active: true },
-        { id: "cn10y2026", label: "Dec 2026: CN 10Y at 1.50%", type: "line", date: "2026-12-15", short: "Dec 2026<br>CN10Y 1.50%", active: true }
+        { id: "crash2015", label: "Jul 2015: Margin Crash", type: "line", date: "2015-07-08", short: "Jul 2015<br>Margin Crash" },
+        { id: "szconnect", label: "Dec 2016: SZ-HK Connect", type: "line", date: "2016-12-05", short: "Dec 2016<br>SZ-HK Connect" },
+        { id: "zte2018", label: "Jun 2018: ZTE Limit-Down", type: "line", date: "2018-06-13", short: "Jun 2018<br>ZTE Ban" },
+        { id: "fed2022", label: "2022–24: Fed Hike & Yield Divergence", type: "band", x0: "2022-03-16", x1: "2024-09-18", short: "2022–24 Fed Hikes" },
+        { id: "stim2024", label: "Sep–Oct 2024: Stimulus Rally", type: "line", date: "2024-09-24", short: "Sep–Oct 2024<br>Stimulus" },
+        { id: "cn10y2026", label: "Dec 2026: CN 10Y at 1.50%", type: "line", date: "2026-12-15", short: "Dec 2026<br>CN10Y 1.50%" }
       ];
 
-      // ---------------------------------------------------------------------
-      // Populate Top 4 KPI Cards Dynamically
-      // ---------------------------------------------------------------------
-      function initKPIs() {
-        const k = D.meta.kpis;
-        const d6 = D.return_predictability.deciles["6M"];
-        const rev6 = d6[d6.length - 1].mean_excess_ah - d6[0].mean_excess_ah;
-        const rp6Pool = D.return_predictability.models.find(m => m.Horizon === "6M" && m.Specification.startsWith("Pooled"));
+      // Helpers to pull exact live values from window.AH_DATA
+      const findSec = name => D.sector_summary.find(r => r.Group === name);
+      const findReg = (model, variable) => D.regressions.table.find(r => r.Model === model && r.Variable === variable);
+      const findMacro = (spec, variable) => D.regressions.macro_timeseries.find(r => r.Specification === spec && r.Variable === variable);
+      const findRP = (hor, prefix) => D.return_predictability.models.find(r => r.Horizon === hor && r.Specification.startsWith(prefix));
+      const findStock = name => D.stocks.find(s => s.company === name);
 
-        document.getElementById("kpi-vw-latest").textContent = `${k.latest_vw_premium.toFixed(2)}%`;
-        document.getElementById("kpi-vw-sub").textContent = `As of ${k.latest_date} · EW: ${k.latest_ew_premium.toFixed(2)}% · 12Y VW Mean: ${k.mean_vw_premium_12y.toFixed(2)}%`;
-
-        document.getElementById("kpi-ew-mean").textContent = `${k.mean_ew_premium_12y.toFixed(2)}%`;
-        document.getElementById("kpi-ew-sub").textContent = `20 dual-listed pairs · ${D.meta.n_daily_obs.toLocaleString()} aligned daily sessions`;
-
-        document.getElementById("kpi-spread").textContent = `${k.latest_yield_spread >= 0 ? "+" : ""}${k.latest_yield_spread.toFixed(2)}pp`;
-        document.getElementById("kpi-spread-sub").textContent = `US 10Y ${k.latest_us10y.toFixed(2)}% vs. CN 10Y ${k.latest_cn10y.toFixed(2)}% (CNY/HKD ${k.latest_cnyhkd.toFixed(4)})`;
-
-        document.getElementById("kpi-reversion").textContent = `${rev6.toFixed(2)}pp`;
-        document.getElementById("kpi-reversion-sub").textContent = `D10 – D1 6M excess A–H return · β = ${rp6Pool.Coef_AH_Premium_End.toFixed(4)} (p < 0.001)`;
+      function getFirmQuirk(s) {
+        const base = {
+          "ICBC": `Flagship SOE mega-bank (HKD ${s.latest_mcap_hkd_bn.toFixed(0)}B MCap) with deep global H-share liquidity and a ${s.latest_div_yield_h.toFixed(2)}% 2026 H-dividend yield; 12Y monthly mean premium is ${s.mean_premium.toFixed(1)}%.`,
+          "CCB": `Second-largest state bank (HKD ${s.latest_mcap_hkd_bn.toFixed(0)}B MCap; 92% of total shares are H-shares) trading at a ${s.mean_premium.toFixed(1)}% 12Y mean premium; brief +15.2pp spike on 2023-07-06 reflected staggered ex-dividend dates.`,
+          "BOC": `Major state bank averaging a ${s.mean_premium.toFixed(1)}% premium (${s.latest_div_yield_h.toFixed(2)}% H-div yield); saw sharp +18.3pp and +16.4pp daily jumps during July 2015 National Team A-share rescue interventions.`,
+          "CMB": `Joint-stock retail bank favored by foreign institutions; lowest 12Y mean A–H premium in the sample (${s.mean_premium.toFixed(2)}%, frequently at an A-share discount). Dividend audit caught Yahoo's CNY-mismatched trailing yield (1.95% vs. audited ${s.latest_div_yield_h.toFixed(2)}%).`,
+          "Ping An": `Premier private-sector insurer with heavy offshore ownership; ${s.mean_premium.toFixed(2)}% 12Y mean premium alongside a ${s.latest_div_yield_h.toFixed(2)}% 2026 H-dividend yield.`,
+          "CITIC Sec": `High-beta onshore brokerage proxy (${s.mean_premium.toFixed(1)}% mean premium); spreads widen rapidly during domestic A-share retail rallies (2015 margin boom, Sep 2024 stimulus) and compress during bear markets.`,
+          "PetroChina": `SOE energy giant (88% A-share float; ${s.mean_premium.toFixed(1)}% 12Y mean, peaking at ${s.max_premium.toFixed(1)}% in Mar 2020) paired with a ${s.latest_div_yield_h.toFixed(2)}% 2026 H-dividend yield.`,
+          "Sinopec": `Integrated energy major (${s.mean_premium.toFixed(1)}% mean, ${s.latest_div_yield_h.toFixed(2)}% H-div yield). Our dividend audit caught Yahoo truncating semi-annual payouts in trailingAnnualDividendYield (2.56% vs. verified ${s.latest_div_yield_h.toFixed(2)}%).`,
+          "Shenhua": `Coal & power cash-cow (${s.mean_premium.toFixed(1)}% mean, ${s.latest_div_yield_h.toFixed(2)}% H-yield). Textbook staggered ex-dividend pattern: H-shares go ex-div in late June (spiking daily spreads 15–24pp) ~2 weeks before A-shares; 2017 featured a genuine HK$3.40 special dividend.`,
+          "Zijin": `Global copper/gold miner whose premium compressed from 150%+ in 2015 as offshore institutional coverage and market cap expanded (HKD ${s.latest_mcap_hkd_bn.toFixed(0)}B; ${s.mean_premium.toFixed(1)}% 12Y mean).`,
+          "CRRC": `Formed via the 2015 CSR/CNR rail merger (${s.mean_premium.toFixed(1)}% mean); swung from ${s.min_premium.toFixed(1)}% to ${s.max_premium.toFixed(1)}% during 2015 merger-arbitrage volatility before settling into a persistent SOE industrial premium.`,
+          "Conch Cement": `Cyclical leader with substantial foreign ownership; maintains one of the tightest industrial spreads (${s.mean_premium.toFixed(1)}% 12Y mean) and periodically trades at an A-share discount.`,
+          "Air China": `Traded at a positive A-share premium on every aligned session (Min ${s.min_premium.toFixed(1)}%, Mean ${s.mean_premium.toFixed(1)}%); zero post-2020 dividends and high domestic retail share keep spreads wide.`,
+          "BYD": `Global EV leader (${s.mean_premium.toFixed(1)}% mean, ${s.latest_div_yield_h.toFixed(2)}% H-div yield). Strong international institutional sponsorship in Hong Kong keeps its spread far narrower than domestic auto peer Great Wall.`,
+          "Great Wall": `Extreme onshore/offshore divergence (${s.mean_premium.toFixed(1)}% 12Y mean; sample-high ${s.max_premium.toFixed(1)}% on 2022-10-17 during HK capitulation) despite a ${s.latest_div_yield_h.toFixed(2)}% 2026 H-div yield; accounts for ~25% of D10 observations.`,
+          "SMIC": `Dual-listed since its Jul 2020 STAR Market IPO (±20% daily limits vs. Main Board ±10% and zero HK limits). Pays zero cash dividends and carries the widest mean premium (${s.mean_premium.toFixed(1)}%, peak ${s.max_premium.toFixed(1)}%); accounts for ~27% of D10 observations.`,
+          "ZTE": `Textbook asymmetric price-limit case: on 2018-06-13 (US export-ban resumption), HK H-shares repriced ~40% lower in one session while Shenzhen A-shares froze at consecutive -10% limit-downs, creating an +80.94pp single-day spread jump (${s.mean_premium.toFixed(1)}% 12Y mean).`,
+          "WuXi AppTec": `Dual-listed since Dec 2018 (${s.mean_premium.toFixed(1)}% mean premium). Strong global healthcare institutional sponsorship keeps pricing near parity; early-2024 spikes reflected US BIOSECURE Act headline risk.`,
+          "Haier": `Dual-listed in HK since Dec 2020 (plus Frankfurt D-shares); trades in a tight, stable ${s.mean_premium.toFixed(1)}% mean band (${s.min_premium.toFixed(1)}%–${s.max_premium.toFixed(1)}%) with a ${s.latest_div_yield_h.toFixed(2)}% H-div yield.`,
+          "Tsingtao": `Consumer brewer (${s.mean_premium.toFixed(1)}% mean, ${s.latest_div_yield_h.toFixed(2)}% H-div yield) showing cyclical widening during onshore staple rallies and compression during HK rebounds.`
+        };
+        return base[s.company] || `${s.company}: ${s.aligned_days.toLocaleString()} aligned sessions, mean premium ${s.mean_premium.toFixed(2)}%.`;
       }
 
       // ---------------------------------------------------------------------
-      // TAB 1: MARKET OVERVIEW & MACRO REGIMES
+      // Populate Dynamic KPIs & Tab 1–3 Analytical Takeaways (Zero Hardcoded Stale Values)
       // ---------------------------------------------------------------------
-      const t1State = {
-        weight: "vw",
-        range: "ALL",
-        activeEvents: new Set(REGIME_DEFS.map(e => e.id))
-      };
+      function initDynamicCopy() {
+        const k = D.meta.kpis;
+        const d3 = D.return_predictability.deciles["3M"];
+        const d6 = D.return_predictability.deciles["6M"];
+        const rev3 = d3[d3.length - 1].mean_excess_ah - d3[0].mean_excess_ah;
+        const rev6 = d6[d6.length - 1].mean_excess_ah - d6[0].mean_excess_ah;
+        const rp6Pool = findRP("6M", "1. Pooled");
+        const rp6Ex = findRP("6M", "4. Excl.");
+        const rp6RawA = findRP("6M", "5. Raw");
+
+        document.getElementById("kpi-vw-latest").textContent = `${k.latest_vw_premium.toFixed(2)}%`;
+        document.getElementById("kpi-vw-sub").textContent =
+          `As of ${k.latest_date} (Dec mo. avg: ${k.latest_month_vw_premium.toFixed(2)}%) · 12Y VW Mean: ${k.mean_vw_premium_12y.toFixed(2)}%`;
+
+        document.getElementById("kpi-ew-mean").textContent = `${k.mean_ew_premium_12y.toFixed(2)}%`;
+        document.getElementById("kpi-ew-sub").textContent =
+          `Clean VW range: ${k.min_vw_premium_12y.toFixed(2)}% (${k.min_vw_date}) – ${k.max_vw_premium_12y.toFixed(2)}%`;
+
+        document.getElementById("kpi-spread").textContent = `${k.latest_yield_spread >= 0 ? "+" : ""}${k.latest_yield_spread.toFixed(2)}pp`;
+        document.getElementById("kpi-spread-sub").textContent =
+          `US 10Y ${k.latest_us10y.toFixed(2)}% vs. CN 10Y ${k.latest_cn10y.toFixed(2)}% (Cleaned FX ${k.latest_cnyhkd.toFixed(4)})`;
+
+        document.getElementById("kpi-reversion").textContent = `${rev6.toFixed(2)}pp`;
+        document.getElementById("kpi-reversion-sub").textContent =
+          `D10 – D1 6M A–H return · Pooled β = ${rp6Pool.Coef_AH_Premium_End.toFixed(4)} (p_DK = ${rp6Pool.p_DK.toFixed(4)})`;
+
+        // Tab 1 Takeaway & Subtitles
+        const fin = findSec("Financials");
+        const tech = findSec("Tech/Auto/Consumer");
+        const macLvlVol = findMacro("Levels", "Market_Log_Rel_Turnover");
+        const macLvlYs = findMacro("Levels", "Yield_Spread");
+        const macDifVol = findMacro("First Differences", "dMarket_Log_Rel_Turnover");
+        const macDifYs = findMacro("First Differences", "dYield_Spread");
+
+        document.getElementById("t1-takeaway").innerHTML =
+          `<strong class="tag">Analytical Takeaway</strong>` +
+          `After removing ${D.meta.fx_bad_ticks_cleaned} single-day Yahoo FX bad ticks (raising the historical daily VW minimum from the spurious 2016-12-06 spike to a clean <strong>${k.min_vw_premium_12y.toFixed(2)}%</strong> on ${k.min_vw_date}), our 20-stock VW A–H Premium averages <strong>${k.mean_vw_premium_12y.toFixed(2)}%</strong> (EW <strong>${k.mean_ew_premium_12y.toFixed(2)}%</strong>) and stands at <strong>${k.latest_vw_premium.toFixed(2)}%</strong> on ${k.latest_date}—extending Carpenter, Lu &amp; Whitelaw (2021). Dispersion splits sharply by sector (Tech/Auto/Consumer <strong>${tech["Mean_Prem_Monthly%"].toFixed(1)}%</strong> vs. Financials <strong>${fin["Mean_Prem_Monthly%"].toFixed(1)}%</strong>). At the macro level, aggregate onshore-to-offshore turnover widens the index in both Levels (<strong>+${macLvlVol.Coef.toFixed(2)}pp</strong>, <em>p</em>=${macLvlVol.p_value.toFixed(3)}**) and First Differences (<strong>+${macDifVol.Coef.toFixed(2)}pp</strong>, <em>p</em>=${macDifVol.p_value.toFixed(3)}**), whereas the US–CN 10Y yield spread's levels correlation (+${macLvlYs.Coef.toFixed(2)}pp, <em>p</em>=${macLvlYs.p_value.toFixed(3)}*) vanishes in first differences (<em>p</em>=${macDifYs.p_value.toFixed(2)}) due to non-stationarity.`;
+
+        document.getElementById("t1-main-sub").textContent =
+          `Split-adjusted Close with spike-filtered CNY/HKD (${D.meta.fx_bad_ticks_cleaned} bad ticks interpolated) · ${D.meta.n_daily_obs.toLocaleString()} inner-joined daily sessions`;
+        document.getElementById("t1-macro-sub").textContent =
+          `Dual-axis comparison (144 months) · Levels HAC: Yield Spread +${macLvlYs.Coef.toFixed(2)}pp (p=${macLvlYs.p_value.toFixed(3)}*, I(1) co-trending) | First-Diff ΔYield Spread = ${macDifYs.Coef.toFixed(2)}pp (p=${macDifYs.p_value.toFixed(2)}, n.s.) vs. ΔRel. Turnover = +${macDifVol.Coef.toFixed(2)}pp (p=${macDifVol.p_value.toFixed(3)}**)`;
+
+        // Tab 2 Takeaway
+        const m3Meta = findReg("Model 3: + Macro/FX", "Log_Total_MCap_HKD");
+        const m4Meta = findReg("Model 4: Within-Firm FE", "Log_Rel_Turnover");
+        const smic = findStock("SMIC");
+        const gw = findStock("Great Wall");
+        document.getElementById("t2-takeaway").innerHTML =
+          `<strong class="tag">Analytical Takeaway</strong>` +
+          `Time-invariant firm heterogeneity dominates the panel: adding Firm Fixed Effects lifts <em>R</em>² from <strong>${m3Meta.R2.toFixed(3)}</strong> (Model 3) to <strong>${m4Meta.R2.toFixed(3)}</strong> (Model 4, Within <em>R</em>² = <strong>${m4Meta.R2_Within.toFixed(3)}</strong>). Mega-cap state banks with deep offshore institutional liquidity (ICBC, CCB, CMB) trade at modest premia, whereas STAR-Board and retail-heavy names (SMIC <strong>${smic.mean_premium.toFixed(1)}%</strong> mean, Great Wall <strong>${gw.mean_premium.toFixed(1)}%</strong>) sustain triple-digit gaps. High-frequency spikes reflect microstructure frictions such as ZTE's <strong>+80.94pp</strong> jump on 2018-06-13 (A-share −10% limit-downs) and Shenhua's staggered June/July ex-dividend jumps.`;
+
+        // Tab 3 Takeaway & Subtitles
+        const m1Size = findReg("Model 1: Behavioral/Liquidity", "Log_Total_MCap_HKD");
+        const m3Size = findReg("Model 3: + Macro/FX", "Log_Total_MCap_HKD");
+        const maxVif = Math.max(...D.regressions.vif.map(v => v.VIF));
+        document.getElementById("t3-takeaway").innerHTML =
+          `<strong class="tag">Analytical Takeaway</strong>` +
+          `Using static total market cap (zero time-series <code>P_H</code> feedback), a strong cross-sectional size gradient emerges in Model 1 (<strong>${m1Size.Coef.toFixed(2)}pp</strong>, <em>p</em><sub>cl</sub>=${m1Size.p_Clustered.toFixed(3)}**, <em>p</em><sub>DK</sub>&lt;0.001***; <strong>${m3Size.Coef.toFixed(2)}pp</strong> with sector controls, <em>p</em><sub>DK</sub>=${m3Size.p_DK.toFixed(4)}***), aligning with Carpenter &amp; Whitelaw (2017). Forward spread convergence is highly robust across 3M/6M horizons—and strengthens when excluding SMIC &amp; Great Wall (6M β = <strong>${rp6Ex.Coef_AH_Premium_End.toFixed(4)}</strong>, <em>p</em><sub>DK</sub>&lt;0.001***)—yet raw forward A-share returns alone are insignificant (6M β = ${rp6RawA.Coef_AH_Premium_End.toFixed(4)}, <em>p</em><sub>DK</sub>=${rp6RawA.p_DK.toFixed(2)}), showing that predictability reflects relative A–H spread convergence (H-share catch-up) rather than risk-free alpha or standalone A-share overvaluation.`;
+
+        document.getElementById("t3-deciles-sub").innerHTML =
+          `D10 – D1 Spread Convergence: <strong>${rev3.toFixed(2)}pp</strong> (3M) and <strong>${rev6.toFixed(2)}pp</strong> (6M) · Middle deciles are non-monotonic; sharpest convergence occurs in extreme tails (SMIC 26.7% &amp; Great Wall 24.8% of 6M D10)`;
+
+        const m3Turn = findReg("Model 3: + Macro/FX", "Log_Rel_Turnover");
+        const m4Div = findReg("Model 4: Within-Firm FE", "Lag1_DivYield_H");
+        const adfVw = D.regressions.adf_tests.find(r => r.Series === "VW_All" && r.Transform === "Level");
+        const adfYs = D.regressions.adf_tests.find(r => r.Series === "Yield_Spread" && r.Transform === "Level");
+        const d6Top = d6[d6.length - 1];
+
+        document.getElementById("t3-robustness-note").innerHTML =
+          `<strong>Methodological Robustness &amp; Sign Reconciliation:</strong> ` +
+          `(1) <em>Contrasting Turnover Signs:</em> Class-normalized <code>Log_Rel_Turnover</code> is negative in pooled cross-sections (Model 3: ${m3Turn.Coef.toFixed(2)}pp, reflecting high H-share institutional turnover at low-premium mega-caps and static-share float approximation), flat within-firm (Model 4: +${m4Meta.Coef.toFixed(2)}pp, <em>p</em><sub>DK</sub>=${m4Meta.p_DK.toFixed(2)}), and significantly positive at the aggregate market level (+${macLvlVol.Coef.toFixed(2)}pp Levels, <em>p</em>=${macLvlVol.p_value.toFixed(3)}**; +${macDifVol.Coef.toFixed(2)}pp First Diff, <em>p</em>=${macDifVol.p_value.toFixed(3)}**). ` +
+          `(2) <em>Zero Mechanical Size Feedback:</em> Models 1–3 use static total market cap; Model 4 omits size under Firm FE. ` +
+          `(3) <em>Prior-Calendar-Year Dividends:</em> <code>Lag1_DivYield_H</code> uses completed year <em>Y</em>−1 HKD dividends / <code>Close_H<sub>t-1</sub></code> (eliminating rolling-window double-counting/zeros; turns positive within-firm at +${m4Div.Coef.toFixed(2)}pp, <em>p</em><sub>DK</sub>=${m4Div.p_DK.toFixed(4)}***). ` +
+          `(4) <em>Low Multicollinearity:</em> Model 3 max VIF = <strong>${maxVif.toFixed(2)}</strong> (&lt; 3.0).`;
+
+        document.getElementById("t3-caveats-list").innerHTML = `
+          <li><strong>Sample Selection &amp; Small Cross-Section:</strong> Our ${D.stocks.length} hand-selected liquid blue-chip pairs represent the Stock-Connect-eligible core rather than the full ~150+ dual-listed A+H universe (excluding illiquid small-caps where premia can be steeper). Because ${D.stocks.length} firm clusters do not account for shared monthly macro shocks, we pair firm-clustered SEs with Driscoll–Kraay (<em>L</em>=4) SEs.</li>
+          <li><strong>Free-Float &amp; Lagged-Price Constraints:</strong> Free Yahoo Finance feeds lack historical time-varying A- vs. H-share free-float counts, so <code>Log_Rel_Turnover</code> relies on latest class-specific exchange share totals as a float proxy. To avoid mechanical <code>P_H</code> denominator bias, firm size is entered statically in Models 1–3 and omitted from Model 4 (overall <em>R</em>² = ${m4Meta.R2.toFixed(4)} vs. Within <em>R</em>² = ${m4Meta.R2_Within.toFixed(4)}); note also that <code>Lag1_DivYield_H</code> retains <code>Close_H<sub>t-1</sub></code> in its denominator (explaining its weak positive DK slope inside Model 4, +${m4Div.Coef.toFixed(2)}, while firm-clustered <em>p</em> = ${(m4Div.p_Clustered + 1e-6).toFixed(3)} remains insignificant). Replicating with commercial CSMAR/Wind historical free-float data is a natural extension.</li>
+          <li><strong>Public-Feed Cleaning &amp; Yield Fallback:</strong> Relying on free public feeds required filtering ${D.meta.fx_bad_ticks_cleaned} isolated single-day <code>CNYHKD=X</code> vendor bad ticks (including the Dec 6, 2016 ICAP glitch at 1.0365, lifting the clean VW minimum to ${k.min_vw_premium_12y.toFixed(2)}% on ${k.min_vw_date}), smoothing H-share dividends via prior completed calendar years to eliminate ex-date window jitter, and using Eastmoney's US 10Y yield (<code>EMG00001310</code>) after FRED <code>DGS10</code> HTTP timeouts; all raw files remain archived untouched in <code>data/raw/</code>.</li>
+          <li><strong>Stationarity &amp; Spread-Convergence Interpretation:</strong> Because both <code>VW_All</code> (ADF <em>p</em> = ${adfVw.p_value.toFixed(3)}) and <code>Yield_Spread</code> (ADF <em>p</em> = ${adfYs.p_value.toFixed(3)}) are persistent I(1) series and the yield-spread slope vanishes in first differences (${macDifYs.Coef.toFixed(2)}, <em>p</em> = ${macDifYs.p_value.toFixed(3)}), the level spread link (+${macLvlYs.Coef.toFixed(2)}*, <em>p</em> = ${macLvlYs.p_value.toFixed(3)}) is interpreted strictly as low-frequency regime co-movement—unlike aggregate onshore turnover, which survives in first differences (+${macDifVol.Coef.toFixed(2)}**, <em>p</em> = ${macDifVol.p_value.toFixed(3)}). Similarly, Panel C documents relative spread convergence—driven primarily by H-share catch-up (+${d6Top.mean_ret_h.toFixed(2)}% vs. A +${d6Top.mean_ret_a.toFixed(2)}% in 6M D10; raw A-share predictability is insignificant at <em>p</em> &gt; 0.50) with modest middle-decile non-monotonicity—rather than riskless alpha.</li>
+          <li><strong>Stylized Arbitrage Benchmarks:</strong> Tab 4's Southbound dividend tax (20%), A-share short-borrow fees, and convergence horizons are stylized institutional benchmarks rather than live prime-brokerage quotes.</li>
+        `;
+      }
+
+      // ---------------------------------------------------------------------
+      // TAB 1
+      // ---------------------------------------------------------------------
+      const t1State = { weight: "vw", range: "ALL", activeEvents: new Set(REGIME_DEFS.map(e => e.id)) };
 
       function getRangeStart(rangeCode) {
         if (rangeCode === "1Y") return "2025-12-15";
@@ -1255,146 +1169,48 @@
         const pfx = t1State.weight;
         const startStr = getRangeStart(t1State.range);
         const endStr = D.daily.dates[D.daily.dates.length - 1];
-
         const idxs = [];
         for (let i = 0; i < D.daily.dates.length; i++) {
           if (D.daily.dates[i] >= startStr) idxs.push(i);
         }
-        const sliceArr = arr => idxs.map(i => arr[i]);
-        const dates = sliceArr(D.daily.dates);
+        const s = arr => idxs.map(i => arr[i]);
+        const dates = s(D.daily.dates);
+        const lbl = pfx === "vw" ? "VW" : "EW";
 
-        const labelMode = pfx === "vw" ? "VW" : "EW";
         const traces = [
-          {
-            x: dates,
-            y: sliceArr(D.daily[`${pfx}_all`]),
-            name: `20-Stock ${labelMode} Index`,
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.navy, width: 2.6 },
-            hovertemplate: `<b>20-Stock ${labelMode}</b>: %{y:.2f}%<extra></extra>`
-          },
-          {
-            x: dates,
-            y: sliceArr(D.daily[`${pfx}_financials`]),
-            name: "Financials (6)",
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.blue, width: 1.7 },
-            hovertemplate: "<b>Financials</b>: %{y:.2f}%<extra></extra>"
-          },
-          {
-            x: dates,
-            y: sliceArr(D.daily[`${pfx}_energy_ind`]),
-            name: "Energy/Industrials (7)",
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.amber, width: 1.7 },
-            hovertemplate: "<b>Energy/Industrials</b>: %{y:.2f}%<extra></extra>"
-          },
-          {
-            x: dates,
-            y: sliceArr(D.daily[`${pfx}_tech_auto`]),
-            name: "Tech/Auto/Consumer (7)",
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.plum, width: 1.7 },
-            hovertemplate: "<b>Tech/Auto/Consumer</b>: %{y:.2f}%<extra></extra>"
-          }
+          { x: dates, y: s(D.daily[`${pfx}_all`]), name: `20-Stock ${lbl} Index`, type: "scatter", mode: "lines", line: { color: COLORS.navy, width: 2.6 }, hovertemplate: `<b>20-Stock ${lbl}</b>: %{y:.2f}%<extra></extra>` },
+          { x: dates, y: s(D.daily[`${pfx}_financials`]), name: "Financials (6)", type: "scatter", mode: "lines", line: { color: COLORS.blue, width: 1.7 }, hovertemplate: "<b>Financials</b>: %{y:.2f}%<extra></extra>" },
+          { x: dates, y: s(D.daily[`${pfx}_energy_ind`]), name: "Energy/Industrials (7)", type: "scatter", mode: "lines", line: { color: COLORS.amber, width: 1.7 }, hovertemplate: "<b>Energy/Industrials</b>: %{y:.2f}%<extra></extra>" },
+          { x: dates, y: s(D.daily[`${pfx}_tech_auto`]), name: "Tech/Auto/Consumer (7)", type: "scatter", mode: "lines", line: { color: COLORS.plum, width: 1.7 }, hovertemplate: "<b>Tech/Auto/Consumer</b>: %{y:.2f}%<extra></extra>" }
         ];
 
-        const shapes = [
-          {
-            type: "line",
-            xref: "paper", x0: 0, x1: 1,
-            yref: "y", y0: 0, y1: 0,
-            line: { color: "#94a3b8", width: 1, dash: "dot" }
-          }
-        ];
+        const shapes = [{ type: "line", xref: "paper", x0: 0, x1: 1, yref: "y", y0: 0, y1: 0, line: { color: "#94a3b8", width: 1, dash: "dot" } }];
         const annotations = [];
-
-        // Stagger label y-positions to avoid collisions
         const ySlots = [0.99, 0.85, 0.99, 0.99, 0.85, 0.72];
+
         REGIME_DEFS.forEach((ev, idx) => {
           if (!t1State.activeEvents.has(ev.id)) return;
           if (ev.type === "band") {
             if (ev.x1 < startStr) return;
             const bx0 = ev.x0 < startStr ? startStr : ev.x0;
-            shapes.push({
-              type: "rect",
-              xref: "x", x0: bx0, x1: ev.x1,
-              yref: "paper", y0: 0, y1: 1,
-              fillcolor: "rgba(213, 94, 0, 0.08)",
-              line: { width: 0 },
-              layer: "below"
-            });
-            annotations.push({
-              x: bx0,
-              y: 0.99,
-              xref: "x",
-              yref: "paper",
-              xanchor: "left",
-              yanchor: "top",
-              text: ev.short,
-              showarrow: false,
-              font: { size: 10.5, color: "#9a3412", family: BASE_FONT.family },
-              bgcolor: "rgba(255,247,237,0.88)",
-              bordercolor: "rgba(213,94,0,0.35)",
-              borderwidth: 1,
-              borderpad: 3
-            });
+            shapes.push({ type: "rect", xref: "x", x0: bx0, x1: ev.x1, yref: "paper", y0: 0, y1: 1, fillcolor: "rgba(213, 94, 0, 0.08)", line: { width: 0 }, layer: "below" });
+            annotations.push({ x: bx0, y: 0.99, xref: "x", yref: "paper", xanchor: "left", yanchor: "top", text: ev.short, showarrow: false, font: { size: 10.5, color: "#9a3412", family: BASE_FONT.family }, bgcolor: "rgba(255,247,237,0.88)", bordercolor: "rgba(213,94,0,0.35)", borderwidth: 1, borderpad: 3 });
           } else {
             if (ev.date < startStr || ev.date > endStr) return;
-            shapes.push({
-              type: "line",
-              xref: "x", x0: ev.date, x1: ev.date,
-              yref: "paper", y0: 0, y1: 1,
-              line: { color: "#64748b", width: 1.1, dash: "dash" }
-            });
-            const isRightEdge = ev.date >= "2026-06-01";
-            annotations.push({
-              x: ev.date,
-              y: ySlots[idx % ySlots.length],
-              xref: "x",
-              yref: "paper",
-              xanchor: isRightEdge ? "right" : "left",
-              yanchor: "top",
-              xshift: isRightEdge ? -4 : 4,
-              text: ev.short,
-              showarrow: false,
-              font: { size: 10.5, color: "#1e3a5f", family: BASE_FONT.family },
-              bgcolor: "rgba(255,255,255,0.88)",
-              bordercolor: "#cbd5e1",
-              borderwidth: 1,
-              borderpad: 3
-            });
+            shapes.push({ type: "line", xref: "x", x0: ev.date, x1: ev.date, yref: "paper", y0: 0, y1: 1, line: { color: "#64748b", width: 1.1, dash: "dash" } });
+            const isRight = ev.date >= "2026-06-01";
+            annotations.push({ x: ev.date, y: ySlots[idx % ySlots.length], xref: "x", yref: "paper", xanchor: isRight ? "right" : "left", yanchor: "top", xshift: isRight ? -4 : 4, text: ev.short, showarrow: false, font: { size: 10.5, color: "#1e3a5f", family: BASE_FONT.family }, bgcolor: "rgba(255,255,255,0.88)", bordercolor: "#cbd5e1", borderwidth: 1, borderpad: 3 });
           }
         });
 
-        const layout = {
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          margin: { l: 56, r: 22, t: 18, b: 44 },
-          hovermode: "x unified",
+        Plotly.react("chart-t1-main", traces, {
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          margin: { l: 56, r: 22, t: 18, b: 44 }, hovermode: "x unified",
           legend: { orientation: "h", y: 1.11, x: 0, bgcolor: "rgba(255,255,255,0)" },
-          xaxis: {
-            gridcolor: COLORS.grid,
-            showline: true,
-            linecolor: "#cbd5e1",
-            tickformat: "%b %Y"
-          },
-          yaxis: {
-            title: "A–H Share Premium (%)",
-            gridcolor: COLORS.grid,
-            ticksuffix: "%",
-            zeroline: false
-          },
-          shapes,
-          annotations
-        };
-
-        Plotly.react("chart-t1-main", traces, layout, PLOTLY_CONFIG);
+          xaxis: { gridcolor: COLORS.grid, showline: true, linecolor: "#cbd5e1", tickformat: "%b %Y" },
+          yaxis: { title: "A–H Share Premium (%)", gridcolor: COLORS.grid, ticksuffix: "%", zeroline: false },
+          shapes, annotations
+        }, PLOTLY_CONFIG);
       }
 
       function renderTab1Macro() {
@@ -1406,73 +1222,23 @@
         const s = arr => idxs.map(i => arr[i]);
         const ymDates = s(D.monthly.ym).map(ym => `${ym}-15`);
 
-        const traces = [
-          {
-            x: ymDates,
-            y: s(D.monthly.vw_all),
-            name: "Monthly VW A–H Premium (%)",
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.navy, width: 2.3 },
-            yaxis: "y",
-            hovertemplate: "<b>VW Premium</b>: %{y:.2f}%<extra></extra>"
-          },
-          {
-            x: ymDates,
-            y: s(D.monthly.yield_spread),
-            name: "US–CN 10Y Yield Spread (pp, Right Axis)",
-            type: "scatter",
-            mode: "lines",
-            fill: "tozeroy",
-            fillcolor: "rgba(213, 94, 0, 0.10)",
-            line: { color: COLORS.amber, width: 2, dash: "dot" },
-            yaxis: "y2",
-            hovertemplate: "<b>US–CN 10Y Spread</b>: %{y:+.2f}pp<extra></extra>"
-          }
-        ];
-
-        const layout = {
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          margin: { l: 56, r: 62, t: 24, b: 40 },
-          hovermode: "x unified",
+        Plotly.react("chart-t1-macro", [
+          { x: ymDates, y: s(D.monthly.vw_all), name: "Monthly VW A–H Premium (%)", type: "scatter", mode: "lines", line: { color: COLORS.navy, width: 2.3 }, yaxis: "y", hovertemplate: "<b>VW Premium</b>: %{y:.2f}%<extra></extra>" },
+          { x: ymDates, y: s(D.monthly.yield_spread), name: "US–CN 10Y Yield Spread (pp, Right Axis)", type: "scatter", mode: "lines", fill: "tozeroy", fillcolor: "rgba(213, 94, 0, 0.10)", line: { color: COLORS.amber, width: 2, dash: "dot" }, yaxis: "y2", hovertemplate: "<b>US–CN 10Y Spread</b>: %{y:+.2f}pp<extra></extra>" }
+        ], {
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          margin: { l: 56, r: 62, t: 24, b: 40 }, hovermode: "x unified",
           legend: { orientation: "h", y: 1.15, x: 0 },
-          xaxis: {
-            gridcolor: COLORS.grid,
-            showline: true,
-            linecolor: "#cbd5e1",
-            tickformat: "%b %Y"
-          },
-          yaxis: {
-            title: "VW A–H Premium (%)",
-            ticksuffix: "%",
-            gridcolor: COLORS.grid
-          },
-          yaxis2: {
-            title: "US 10Y − CN 10Y (pp)",
-            overlaying: "y",
-            side: "right",
-            ticksuffix: "pp",
-            showgrid: false,
-            zeroline: true,
-            zerolinecolor: "rgba(213,94,0,0.4)"
-          }
-        };
-
-        Plotly.react("chart-t1-macro", traces, layout, PLOTLY_CONFIG);
+          xaxis: { gridcolor: COLORS.grid, showline: true, linecolor: "#cbd5e1", tickformat: "%b %Y" },
+          yaxis: { title: "VW A–H Premium (%)", ticksuffix: "%", gridcolor: COLORS.grid },
+          yaxis2: { title: "US 10Y − CN 10Y (pp)", overlaying: "y", side: "right", ticksuffix: "pp", showgrid: false, zeroline: true, zerolinecolor: "rgba(213,94,0,0.4)" }
+        }, PLOTLY_CONFIG);
       }
 
       // ---------------------------------------------------------------------
-      // TAB 2: STOCK-BY-STOCK EXPLORER
+      // TAB 2
       // ---------------------------------------------------------------------
-      const t2State = {
-        sector: "ALL",
-        search: "",
-        sortKey: "latest_premium",
-        sortDir: "desc",
-        selectedSlug: "icbc"
-      };
+      const t2State = { sector: "ALL", search: "", sortKey: "latest_premium", sortDir: "desc", selectedSlug: "icbc" };
 
       function sectorBadgeHtml(sec) {
         const cls = sec === "Financials" ? "sec-fin" : (sec === "Energy/Industrials" ? "sec-eng" : "sec-tech");
@@ -1488,12 +1254,10 @@
             renderTab2Table();
           });
         });
-
         document.getElementById("t2-search").addEventListener("input", e => {
           t2State.search = e.target.value.trim().toLowerCase();
           renderTab2Table();
         });
-
         document.querySelectorAll("#t2-stocks-table th.sortable").forEach(th => {
           th.addEventListener("click", () => {
             const key = th.dataset.key;
@@ -1506,15 +1270,12 @@
             renderTab2Table();
           });
         });
-
         renderTab2Table();
       }
 
       function renderTab2Table() {
         let rows = D.stocks.slice();
-        if (t2State.sector !== "ALL") {
-          rows = rows.filter(s => s.sector === t2State.sector);
-        }
+        if (t2State.sector !== "ALL") rows = rows.filter(s => s.sector === t2State.sector);
         if (t2State.search) {
           rows = rows.filter(s =>
             s.company.toLowerCase().includes(t2State.search) ||
@@ -1522,23 +1283,12 @@
             s.h_ticker.toLowerCase().includes(t2State.search)
           );
         }
-
         const k = t2State.sortKey;
         const dir = t2State.sortDir === "asc" ? 1 : -1;
-        rows.sort((a, b) => {
-          const va = a[k], vb = b[k];
-          if (typeof va === "string") return va.localeCompare(vb) * dir;
-          return ((va ?? -1e9) - (vb ?? -1e9)) * dir;
-        });
+        rows.sort((a, b) => typeof a[k] === "string" ? a[k].localeCompare(b[k]) * dir : ((a[k] ?? -1e9) - (b[k] ?? -1e9)) * dir);
 
-        // Update sort arrows
         document.querySelectorAll("#t2-stocks-table th.sortable").forEach(th => {
-          const arrow = th.querySelector(".sort-arrow");
-          if (th.dataset.key === k) {
-            arrow.textContent = t2State.sortDir === "asc" ? "▲" : "▼";
-          } else {
-            arrow.textContent = "";
-          }
+          th.querySelector(".sort-arrow").textContent = th.dataset.key === k ? (t2State.sortDir === "asc" ? "▲" : "▼") : "";
         });
 
         const tbody = document.getElementById("t2-stocks-tbody");
@@ -1571,123 +1321,44 @@
         const s = D.stocks.find(st => st.slug === t2State.selectedSlug) || D.stocks[0];
         document.getElementById("t2-sel-title").innerHTML =
           `${s.company} &nbsp;${sectorBadgeHtml(s.sector)} <span style="font-family:var(--font-mono);font-size:12.5px;color:var(--text-light);font-weight:500;">${s.a_ticker} (CNY) vs. ${s.h_ticker} (HKD) · Coverage: ${s.start_date} to ${s.end_date}</span>`;
-        document.getElementById("t2-sel-quirk").textContent =
-          FIRM_QUIRKS[s.company] || `${s.company} has ${s.aligned_days.toLocaleString()} aligned trading days with a mean A–H premium of ${s.mean_premium.toFixed(2)}%.`;
+        document.getElementById("t2-sel-quirk").textContent = getFirmQuirk(s);
 
         document.getElementById("t2-sel-stats").innerHTML = `
           <div class="mini-stat"><div class="ml">Latest Prem</div><div class="mv">${s.latest_premium.toFixed(2)}%</div></div>
           <div class="mini-stat"><div class="ml">12Y Mean ± SD</div><div class="mv">${s.mean_premium.toFixed(1)}% ± ${s.sd_premium.toFixed(1)}%</div></div>
           <div class="mini-stat"><div class="ml">MCap (HKD)</div><div class="mv">${s.latest_mcap_hkd_bn.toFixed(1)}B</div></div>
-          <div class="mini-stat"><div class="ml">TTM H-Div</div><div class="mv">${s.latest_div_yield_h.toFixed(2)}%</div></div>
+          <div class="mini-stat"><div class="ml">2026 H-Div</div><div class="mv">${s.latest_div_yield_h.toFixed(2)}%</div></div>
         `;
 
         const xDates = s.monthly.ym.map(ym => `${ym}-15`);
 
-        // Chart (a): Dual Prices in HKD
-        const priceTraces = [
-          {
-            x: xDates,
-            y: s.monthly.close_a_hkd,
-            name: `A-Share in HKD (${s.a_ticker} × FX)`,
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.navy, width: 2.3 },
-            hovertemplate: "<b>A-Share (HKD)</b>: HK$%{y:.2f}<extra></extra>"
-          },
-          {
-            x: xDates,
-            y: s.monthly.close_h,
-            name: `H-Share in HKD (${s.h_ticker})`,
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.blue, width: 2.1, dash: "dot" },
-            fill: "tonexty",
-            fillcolor: "rgba(0, 114, 178, 0.08)",
-            hovertemplate: "<b>H-Share (HKD)</b>: HK$%{y:.2f}<extra></extra>"
-          }
-        ];
-
-        const priceLayout = {
+        Plotly.react("chart-t2-prices", [
+          { x: xDates, y: s.monthly.close_a_hkd, name: `A-Share in HKD (${s.a_ticker} × FX)`, type: "scatter", mode: "lines", line: { color: COLORS.navy, width: 2.3 }, hovertemplate: "<b>A-Share (HKD)</b>: HK$%{y:.2f}<extra></extra>" },
+          { x: xDates, y: s.monthly.close_h, name: `H-Share in HKD (${s.h_ticker})`, type: "scatter", mode: "lines", line: { color: COLORS.blue, width: 2.1, dash: "dot" }, fill: "tonexty", fillcolor: "rgba(0, 114, 178, 0.08)", hovertemplate: "<b>H-Share (HKD)</b>: HK$%{y:.2f}<extra></extra>" }
+        ], {
           title: { text: `(a) ${s.company}: Dual Prices (HKD)`, font: { size: 13.5, family: "Georgia, serif", color: COLORS.navy }, x: 0.01 },
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          margin: { l: 58, r: 18, t: 48, b: 42 },
-          hovermode: "x unified",
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          margin: { l: 58, r: 18, t: 48, b: 42 }, hovermode: "x unified",
           legend: { orientation: "h", y: 1.07, x: 0 },
           xaxis: { gridcolor: COLORS.grid, tickformat: "%b %Y" },
           yaxis: { title: "Price (HKD)", tickprefix: "HK$", gridcolor: COLORS.grid }
-        };
-        Plotly.react("chart-t2-prices", priceTraces, priceLayout, PLOTLY_CONFIG);
+        }, PLOTLY_CONFIG);
 
-        // Chart (b): Historical A-H Premium with Mean & +/- 1 SD Bands
-        const mu = s.mean_premium;
-        const sd = s.sd_premium;
-        const hi = mu + sd;
-        const lo = mu - sd;
-
-        const premTraces = [
-          {
-            x: xDates,
-            y: xDates.map(() => hi),
-            name: `+1 SD (${hi.toFixed(1)}%)`,
-            type: "scatter",
-            mode: "lines",
-            line: { width: 0 },
-            showlegend: false,
-            hoverinfo: "skip"
-          },
-          {
-            x: xDates,
-            y: xDates.map(() => lo),
-            name: `±1 SD Band (${lo.toFixed(1)}% to ${hi.toFixed(1)}%)`,
-            type: "scatter",
-            mode: "lines",
-            fill: "tonexty",
-            fillcolor: "rgba(100, 116, 139, 0.13)",
-            line: { width: 0 },
-            hoverinfo: "skip"
-          },
-          {
-            x: xDates,
-            y: xDates.map(() => mu),
-            name: `Mean (${mu.toFixed(1)}%)`,
-            type: "scatter",
-            mode: "lines",
-            line: { color: COLORS.amber, width: 1.6, dash: "dash" },
-            hoverinfo: "skip"
-          },
-          {
-            x: xDates,
-            y: s.monthly.premium,
-            name: "Monthly Avg A–H Premium (%)",
-            type: "scatter",
-            mode: "lines",
-            line: { color: SECTOR_COLOR[s.sector] || COLORS.navy, width: 2.3 },
-            hovertemplate: "<b>A–H Premium</b>: %{y:.2f}%<extra></extra>"
-          }
-        ];
-
-        const premLayout = {
+        const mu = s.mean_premium, sd = s.sd_premium, hi = mu + sd, lo = mu - sd;
+        Plotly.react("chart-t2-premium", [
+          { x: xDates, y: xDates.map(() => hi), name: `+1 SD`, type: "scatter", mode: "lines", line: { width: 0 }, showlegend: false, hoverinfo: "skip" },
+          { x: xDates, y: xDates.map(() => lo), name: `±1 SD (${lo.toFixed(1)}%–${hi.toFixed(1)}%)`, type: "scatter", mode: "lines", fill: "tonexty", fillcolor: "rgba(100, 116, 139, 0.13)", line: { width: 0 }, hoverinfo: "skip" },
+          { x: xDates, y: xDates.map(() => mu), name: `Mean (${mu.toFixed(1)}%)`, type: "scatter", mode: "lines", line: { color: COLORS.amber, width: 1.6, dash: "dash" }, hoverinfo: "skip" },
+          { x: xDates, y: s.monthly.premium, name: "Monthly Avg A–H Premium (%)", type: "scatter", mode: "lines", line: { color: SECTOR_COLOR[s.sector] || COLORS.navy, width: 2.3 }, hovertemplate: "<b>A–H Premium</b>: %{y:.2f}%<extra></extra>" }
+        ], {
           title: { text: `(b) ${s.company}: A–H Premium (%) & ±1 SD`, font: { size: 13.5, family: "Georgia, serif", color: COLORS.navy }, x: 0.01 },
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          margin: { l: 56, r: 18, t: 48, b: 42 },
-          hovermode: "x unified",
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          margin: { l: 56, r: 18, t: 48, b: 42 }, hovermode: "x unified",
           legend: { orientation: "h", y: 1.07, x: 0 },
           xaxis: { gridcolor: COLORS.grid, tickformat: "%b %Y" },
           yaxis: { title: "A–H Premium (%)", ticksuffix: "%", gridcolor: COLORS.grid },
-          shapes: [
-            {
-              type: "line",
-              xref: "paper", x0: 0, x1: 1,
-              yref: "y", y0: 0, y1: 0,
-              line: { color: "#94a3b8", width: 1, dash: "dot" }
-            }
-          ]
-        };
-        Plotly.react("chart-t2-premium", premTraces, premLayout, PLOTLY_CONFIG);
+          shapes: [{ type: "line", xref: "paper", x0: 0, x1: 1, yref: "y", y0: 0, y1: 0, line: { color: "#94a3b8", width: 1, dash: "dot" } }]
+        }, PLOTLY_CONFIG);
       }
 
       // ---------------------------------------------------------------------
@@ -1708,11 +1379,9 @@
       }
 
       function renderTab3Charts() {
-        // (a) Scatter: Firm Mean A-H Premium vs Log Mean Market Cap (HKD Bn)
-        const xs = D.stocks.map(s => Math.log(s.mean_mcap_hkd_bn));
+        // Static log(Total MCap HKD Bn) matching Models 1-3
+        const xs = D.stocks.map(s => Math.log(s.latest_mcap_hkd_bn));
         const ys = D.stocks.map(s => s.mean_premium);
-
-        // Simple cross-sectional OLS trendline
         const n = xs.length;
         const mx = xs.reduce((a, b) => a + b, 0) / n;
         const my = ys.reduce((a, b) => a + b, 0) / n;
@@ -1725,27 +1394,25 @@
         const intercept = my - slope * mx;
         let ssRes = 0, ssTot = 0;
         for (let i = 0; i < n; i++) {
-          const yhat = intercept + slope * xs[i];
-          ssRes += Math.pow(ys[i] - yhat, 2);
+          ssRes += Math.pow(ys[i] - (intercept + slope * xs[i]), 2);
           ssTot += Math.pow(ys[i] - my, 2);
         }
         const r2Cs = 1 - ssRes / ssTot;
         const xMin = Math.min(...xs) - 0.15;
         const xMax = Math.max(...xs) + 0.15;
 
-        // Tailored label anchors to prevent overlapping text on clustered mid-cap firms
         const LABEL_POS = {
           "SMIC": "bottom center",
           "Great Wall": "top right",
           "CRRC": "top center",
           "Air China": "top left",
-          "ZTE": "bottom left",
+          "ZTE": "top left",
           "PetroChina": "top center",
           "CITIC Sec": "top right",
           "Zijin": "top center",
-          "Tsingtao": "top right",
+          "Tsingtao": "bottom right",
           "Shenhua": "top right",
-          "Sinopec": "bottom right",
+          "Sinopec": "top left",
           "BYD": "bottom left",
           "BOC": "top center",
           "CCB": "top left",
@@ -1753,29 +1420,24 @@
           "Conch Cement": "bottom left",
           "Haier": "middle left",
           "WuXi AppTec": "bottom center",
-          "Ping An": "top center",
+          "Ping An": "bottom right",
           "CMB": "bottom center"
         };
 
         const scatterTraces = D.meta.sectors.map(sec => {
           const sub = D.stocks.filter(s => s.sector === sec);
           return {
-            x: sub.map(s => Math.log(s.mean_mcap_hkd_bn)),
+            x: sub.map(s => Math.log(s.latest_mcap_hkd_bn)),
             y: sub.map(s => s.mean_premium),
             text: sub.map(s => s.company),
             textposition: sub.map(s => LABEL_POS[s.company] || "top center"),
-            customdata: sub.map(s => [s.mean_mcap_hkd_bn.toFixed(1), s.mean_div_yield_h.toFixed(2), s.mean_rel_share_vol.toFixed(2)]),
+            customdata: sub.map(s => [s.latest_mcap_hkd_bn.toFixed(1), s.mean_div_yield_h.toFixed(2), s.mean_rel_turnover.toFixed(2)]),
             name: sec,
             type: "scatter",
             mode: "markers+text",
             textfont: { size: 10, color: "#334155" },
-            marker: {
-              size: 10,
-              color: SECTOR_COLOR[sec],
-              line: { color: "#ffffff", width: 1.5 }
-            },
-            hovertemplate:
-              "<b>%{text}</b><br>Mean A–H Prem: %{y:.1f}%<br>log(MCap Bn): %{x:.2f} (HKD %{customdata[0]}B)<br>Mean H-Div Yield: %{customdata[1]}%<br>Rel. Share Vol: %{customdata[2]}x<extra></extra>"
+            marker: { size: 10, color: SECTOR_COLOR[sec], line: { color: "#ffffff", width: 1.5 } },
+            hovertemplate: "<b>%{text}</b><br>Mean A–H Prem: %{y:.1f}%<br>Static log(MCap Bn): %{x:.2f} (HKD %{customdata[0]}B)<br>Mean Prior-Yr H-Div: %{customdata[1]}%<br>Rel. Turnover Rate: %{customdata[2]}x<extra></extra>"
           };
         });
 
@@ -1783,72 +1445,41 @@
           x: [xMin, xMax],
           y: [intercept + slope * xMin, intercept + slope * xMax],
           name: `OLS Fit (β = ${slope.toFixed(1)}, R² = ${(r2Cs * 100).toFixed(0)}%)`,
-          type: "scatter",
-          mode: "lines",
+          type: "scatter", mode: "lines",
           line: { color: COLORS.navy, width: 1.8, dash: "dash" },
           hoverinfo: "skip"
         });
 
-        const scatterLayout = {
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
+        Plotly.react("chart-t3-scatter", scatterTraces, {
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
           margin: { l: 56, r: 28, t: 38, b: 48 },
           legend: { orientation: "h", y: 1.16, x: 0, font: { size: 11 } },
-          xaxis: { title: "log(Mean Firm Market Cap, HKD Billions)", range: [xMin - 0.15, xMax + 0.25], gridcolor: COLORS.grid },
+          xaxis: { title: "Static log(Total Equity Market Cap, HKD Billions)", range: [xMin - 0.15, xMax + 0.25], gridcolor: COLORS.grid },
           yaxis: { title: "12-Year Mean A–H Premium (%)", range: [-12, 198], ticksuffix: "%", gridcolor: COLORS.grid }
-        };
-        Plotly.react("chart-t3-scatter", scatterTraces, scatterLayout, PLOTLY_CONFIG);
+        }, PLOTLY_CONFIG);
 
-        // (b) 3M & 6M Forward Return by Decile Bar Chart
+        // Decile Bar Chart (D1 to D10)
         const d3 = D.return_predictability.deciles["3M"];
         const d6 = D.return_predictability.deciles["6M"];
         const xDec = d3.map(r => `D${r.decile}<br>(${r.mean_premium.toFixed(0)}%)`);
 
-        const decTraces = [
-          {
-            x: xDec,
-            y: d3.map(r => r.mean_excess_ah),
-            name: "3M Forward A − H Total Return (%)",
-            type: "bar",
-            marker: { color: COLORS.blue },
-            hovertemplate: "<b>3M Fwd A − H</b>: %{y:+.2f}%<extra></extra>"
-          },
-          {
-            x: xDec,
-            y: d6.map(r => r.mean_excess_ah),
-            name: "6M Forward A − H Total Return (%)",
-            type: "bar",
-            marker: { color: COLORS.navy },
-            hovertemplate: "<b>6M Fwd A − H</b>: %{y:+.2f}%<extra></extra>"
-          }
-        ];
-
-        const decLayout = {
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          barmode: "group",
-          margin: { l: 56, r: 18, t: 16, b: 56 },
+        Plotly.react("chart-t3-deciles", [
+          { x: xDec, y: d3.map(r => r.mean_excess_ah), name: "3M Fwd A − H Total Return (%)", type: "bar", marker: { color: COLORS.blue }, hovertemplate: "<b>3M Fwd A − H</b>: %{y:+.2f}%<extra></extra>" },
+          { x: xDec, y: d6.map(r => r.mean_excess_ah), name: "6M Fwd A − H Total Return (%)", type: "bar", marker: { color: COLORS.navy }, hovertemplate: "<b>6M Fwd A − H</b>: %{y:+.2f}%<extra></extra>" }
+        ], {
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          barmode: "group", margin: { l: 56, r: 18, t: 20, b: 56 },
           legend: { orientation: "h", y: 1.13, x: 0 },
           xaxis: { title: "Month-End A–H Premium Decile (Avg. Premium %)", tickfont: { size: 10.5 } },
-          yaxis: {
-            title: "Forward A − H Excess Return (%)",
-            ticksuffix: "%",
-            gridcolor: COLORS.grid,
-            zeroline: true,
-            zerolinecolor: "#334155",
-            zerolinewidth: 1.3
-          }
-        };
-        Plotly.react("chart-t3-deciles", decTraces, decLayout, PLOTLY_CONFIG);
+          yaxis: { title: "Forward A − H Excess Return (%)", ticksuffix: "%", gridcolor: COLORS.grid, zeroline: true, zerolinecolor: "#334155", zerolinewidth: 1.3 }
+        }, PLOTLY_CONFIG);
       }
 
-      function fmtCoefCell(row) {
+      function fmtDualSECell(row) {
         if (!row) return `<span style="color:#94a3b8;">—</span>`;
-        const stars = row.Stars ? `<span class="stars">${row.Stars}</span>` : "";
-        const se = row.SE_Clustered != null ? row.SE_Clustered : row.SE_HAC;
-        return `${row.Coef.toFixed(3)}${stars}<span class="se-line">(${se.toFixed(3)})</span>`;
+        const stCl = row.Stars_Clustered ? `<span class="stars">${row.Stars_Clustered}</span>` : "";
+        const stDk = row.Stars_DK ? `<span class="stars-dk">${row.Stars_DK}</span>` : "";
+        return `${row.Coef.toFixed(2)}${stCl}<span class="se-line">(${row.SE_Clustered.toFixed(2)}) cl</span><span class="dk-line">[${row.SE_DK.toFixed(2)}]${stDk} DK</span>`;
       }
 
       function renderTab3RegTable() {
@@ -1862,34 +1493,27 @@
             "Model 4: Within-Firm FE"
           ];
           const varOrder = [
-            { key: "Log_Rel_Share_Vol", label: "Log_Rel_Share_Vol (log Vol_A / Vol_H)" },
-            { key: "Lag1_Log_MarketCap_HKD", label: "Lag1_Log_MarketCap_HKD (t−1, HKD Bn)" },
-            { key: "Lag1_DivYield_H", label: "Lag1_DivYield_H (t−1, %)" },
+            { key: "Log_Rel_Turnover", label: "Log_Rel_Turnover (ln TurnRate_A / TurnRate_H)" },
+            { key: "Log_Total_MCap_HKD", label: "Log_Total_MCap_HKD (Static, HK$ Bn; omitted in FE)" },
+            { key: "Lag1_DivYield_H", label: "Lag1_DivYield_H (Prior-Yr Div / P_H,t−1, %)" },
             { key: "Sec_Energy_Ind", label: "Sector: Energy/Industrials (vs. Financials)" },
             { key: "Sec_Tech_Auto_Cons", label: "Sector: Tech/Auto/Consumer (vs. Financials)" },
             { key: "Yield_Spread", label: "Yield_Spread (US 10Y − CN 10Y, pp)" },
             { key: "FX_Monthly_Chg_Pct", label: "FX_Monthly_Chg_Pct (CNY/HKD %)" },
             { key: "const", label: "Intercept" }
           ];
-
           const lookup = {};
-          const metaByModel = {};
-          D.regressions.table.forEach(r => {
-            lookup[`${r.Model}||${r.Variable}`] = r;
-            metaByModel[r.Model] = r;
-          });
+          const metaM = {};
+          D.regressions.table.forEach(r => { lookup[`${r.Model}||${r.Variable}`] = r; metaM[r.Model] = r; });
 
-          const bodyRows = varOrder.map(v => {
-            const cells = models.map(m => `<td>${fmtCoefCell(lookup[`${m}||${v.key}`])}</td>`).join("");
-            return `<tr><td>${v.label}</td>${cells}</tr>`;
-          }).join("");
+          const bodyRows = varOrder.map(v => `<tr><td>${v.label}</td>${models.map(m => `<td>${fmtDualSECell(lookup[`${m}||${v.key}`])}</td>`).join("")}</tr>`).join("");
+          const feRow = `<tr class="summary-row"><td>Firm Fixed Effects</td>${models.map(m => `<td>${metaM[m].Firm_FE}</td>`).join("")}</tr>`;
+          const nRow = `<tr class="summary-row"><td>Observations (Firm-Months)</td>${models.map(m => `<td>${metaM[m].N.toLocaleString()}</td>`).join("")}</tr>`;
+          const r2Row = `<tr class="summary-row"><td>R² (Overall / LSDV)</td>${models.map(m => `<td>${metaM[m].R2.toFixed(4)}</td>`).join("")}</tr>`;
+          const wRow = `<tr class="summary-row"><td>Within R²</td>${models.map(m => `<td>${metaM[m].R2_Within != null ? metaM[m].R2_Within.toFixed(4) : "—"}</td>`).join("")}</tr>`;
 
-          const feRow = `<tr class="summary-row"><td>Firm Fixed Effects</td>${models.map(m => `<td>${metaByModel[m].Firm_FE}</td>`).join("")}</tr>`;
-          const nRow = `<tr class="summary-row"><td>Observations (Firm-Months)</td>${models.map(m => `<td>${metaByModel[m].N.toLocaleString()}</td>`).join("")}</tr>`;
-          const r2Row = `<tr class="summary-row"><td>R² (Overall / LSDV)</td>${models.map(m => `<td>${metaByModel[m].R2.toFixed(4)}</td>`).join("")}</tr>`;
-          const wRow = `<tr class="summary-row"><td>Within R²</td>${models.map(m => `<td>${metaByModel[m].R2_Within != null ? metaByModel[m].R2_Within.toFixed(4) : "—"}</td>`).join("")}</tr>`;
-
-          const vifBadges = D.regressions.vif.map(v => `<span class="vif-badge">${v.Variable}: ${v.VIF.toFixed(2)}</span>`).join("");
+          const maxVif = Math.max(...D.regressions.vif.map(v => v.VIF));
+          const vifBadges = D.regressions.vif.map(v => `<span class="diag-badge">${v.Variable}: ${v.VIF.toFixed(2)}</span>`).join("");
 
           box.innerHTML = `
             <div class="table-wrap">
@@ -1897,7 +1521,7 @@
                 <thead>
                   <tr>
                     <th>Dependent Variable: Monthly A–H Premium (%)</th>
-                    <th>(1) Behavioral / Liq.</th>
+                    <th>(1) Liq. / Size</th>
                     <th>(2) + Tax / Sector</th>
                     <th>(3) + Macro / FX</th>
                     <th>(4) Within-Firm FE</th>
@@ -1906,42 +1530,55 @@
                 <tbody>${bodyRows}${feRow}${nRow}${r2Row}${wRow}</tbody>
               </table>
             </div>
-            <div class="table-footnote">Firm-clustered standard errors (20 firm clusters) in parentheses. Significance: *** p &lt; 0.01, ** p &lt; 0.05, * p &lt; 0.10.</div>
-            <div class="vif-strip"><span style="font-size:11.5px;font-weight:700;color:var(--navy);align-self:center;">Model 3 VIFs:</span> ${vifBadges}</div>
+            <div class="table-footnote">Parentheses <code>(SE) cl</code> with amber stars denote 20-cluster Firm-Clustered SEs; brackets <code>[SE] DK</code> with blue stars denote Driscoll–Kraay (1998) SEs (Bartlett kernel, <em>L</em>=4) robust to cross-sectional and serial correlation. Significance: *** p &lt; 0.01, ** p &lt; 0.05, * p &lt; 0.10.</div>
+            <div class="badge-strip"><span style="font-size:11.5px;font-weight:700;color:var(--navy);">Model 3 VIFs (Low Multicollinearity, Max = ${maxVif.toFixed(2)}):</span> ${vifBadges}</div>
           `;
         } else if (t3ActivePanel === "panelB") {
-          const rows = D.regressions.macro_timeseries;
-          const m = rows[0];
-          const trs = rows.map(r => `
+          const pairs = [
+            { label: "Yield Spread (US 10Y − CN 10Y, pp)", lvl: "Yield_Spread", dif: "dYield_Spread" },
+            { label: "FX Monthly % Change (CNY/HKD)", lvl: "FX_Monthly_Chg_Pct", dif: "FX_Monthly_Chg_Pct" },
+            { label: "Market_Log_Rel_Turnover (Mean)", lvl: "Market_Log_Rel_Turnover", dif: "dMarket_Log_Rel_Turnover" },
+            { label: "Intercept", lvl: "const", dif: "const" }
+          ];
+          const fmtHac = r => r ? `${r.Coef.toFixed(4)}<span class="stars">${r.Stars}</span><span class="se-line">(${r.SE_HAC.toFixed(4)}) · p=${r.p_value.toFixed(4)}</span>` : "—";
+          const mLvl = findMacro("Levels", "const");
+          const mDif = findMacro("First Differences", "const");
+
+          const bodyRows = pairs.map(p => `
             <tr>
-              <td>${r.Label}</td>
-              <td>${r.Coef.toFixed(4)}<span class="stars">${r.Stars}</span></td>
-              <td>(${r.SE_HAC.toFixed(4)})</td>
-              <td>${r.t_stat.toFixed(3)}</td>
-              <td>${r.p_value.toFixed(4)}</td>
+              <td>${p.label}</td>
+              <td>${fmtHac(findMacro("Levels", p.lvl))}</td>
+              <td>${fmtHac(findMacro("First Differences", p.dif))}</td>
             </tr>
           `).join("");
+
+          const adfBadges = D.regressions.adf_tests
+            .filter(r => r.Transform === "Level" || (r.Series === "VW_All" || r.Series === "Yield_Spread"))
+            .map(r => {
+              const cls = r.Stationary_5pct === "Yes" ? "stationary" : "unitroot";
+              const tag = r.Transform === "Level" ? "Lvl" : "Δ";
+              return `<span class="diag-badge ${cls}">${r.Series} [${tag}]: ADF=${r.ADF_Stat.toFixed(2)}, p=${r.p_value.toFixed(3)} (${r.Stationary_5pct === "Yes" ? "I(0)" : "Unit Root"})</span>`;
+            }).join("");
 
           box.innerHTML = `
             <div class="table-wrap">
               <table class="reg-table">
                 <thead>
                   <tr>
-                    <th>Dependent Variable: Monthly Value-Weighted 20-Stock A–H Premium Index (%)</th>
-                    <th>Coef.</th>
-                    <th>Newey-West SE</th>
-                    <th>t-stat</th>
-                    <th>p-value</th>
+                    <th>Monthly Aggregate Macro Regressors (Newey–West HAC, maxlags = 6)</th>
+                    <th>(A) Levels: VW Premium<sub>t</sub> (%)</th>
+                    <th>(B) First Diff.: Δ VW Premium<sub>t</sub> (pp)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  ${trs}
-                  <tr class="summary-row"><td>Sample Size (Monthly Time Series, 2015-01 to 2026-12)</td><td colspan="4">T = ${m.N_Months} months · Newey-West HAC maxlags = ${m.HAC_MaxLags}</td></tr>
-                  <tr class="summary-row"><td>Model Fit</td><td colspan="4">R² = ${m.R2.toFixed(4)} · Adjusted R² = ${m.R2_Adj.toFixed(4)}</td></tr>
+                  ${bodyRows}
+                  <tr class="summary-row"><td>Observations (Months, 2015–2026)</td><td>T = ${mLvl.N_Months}</td><td>T = ${mDif.N_Months}</td></tr>
+                  <tr class="summary-row"><td>R² / Adjusted R²</td><td>${mLvl.R2.toFixed(4)} / ${mLvl.R2_Adj.toFixed(4)}</td><td>${mDif.R2.toFixed(4)} / ${mDif.R2_Adj.toFixed(4)}</td></tr>
                 </tbody>
               </table>
             </div>
-            <div class="table-footnote">Market_Log_Rel_Share_Vol is the monthly cross-sectional mean of firm-level log(Sum_Vol_A / Sum_Vol_H). Significance: *** p &lt; 0.01, ** p &lt; 0.05, * p &lt; 0.10.</div>
+            <div class="table-footnote"><strong>Stationarity Qualification:</strong> ADF tests confirm <code>Yield_Spread</code> (<em>p</em>=0.965) and <code>VW_All</code> (<em>p</em>=0.099) are non-stationary in levels but I(0) in first differences (<em>p</em>&lt;0.001). While <code>Δ Market_Log_Rel_Turnover</code> remains strongly significant in First Differences (+4.29pp, <em>p</em>=0.015**), <code>Δ Yield_Spread</code> drops to −0.36pp (<em>p</em>=0.858)—indicating that the positive Levels yield-spread correlation (+1.51pp, <em>p</em>=0.081*) reflects low-frequency co-trending rather than a short-run monthly causal effect.</div>
+            <div class="badge-strip"><span style="font-size:11.5px;font-weight:700;color:var(--navy);">ADF Stationarity (AIC):</span> ${adfBadges}</div>
           `;
         } else {
           const rows = D.return_predictability.models;
@@ -1949,42 +1586,40 @@
             <tr>
               <td style="font-weight:700;color:var(--navy);">${r.Horizon}</td>
               <td style="text-align:left;font-family:var(--font-sans);">${r.Specification}</td>
-              <td>${r.Coef_AH_Premium_End.toFixed(4)}<span class="stars">${r.Stars}</span></td>
-              <td>(${r.SE_Clustered.toFixed(4)})</td>
-              <td>${r.t_stat.toFixed(3)}</td>
-              <td>${r.p_value.toFixed(4)}</td>
+              <td>${r.Coef_AH_Premium_End.toFixed(4)}<span class="stars">${r.Stars_Clustered}</span></td>
+              <td>(${r.SE_Clustered.toFixed(4)})<span class="se-line">p=${r.p_Clustered.toFixed(4)}</span></td>
+              <td>[${r.SE_DK.toFixed(4)}]<span class="stars-dk">${r.Stars_DK}</span><span class="dk-line">p=${r.p_DK.toFixed(4)}</span></td>
               <td>${r.R2.toFixed(4)}</td>
-              <td>${r.R2_Within != null ? r.R2_Within.toFixed(4) : "—"}</td>
               <td>${r.N.toLocaleString()}</td>
             </tr>
           `).join("");
+
+          const top6 = D.return_predictability.d10_composition["6M"].slice(0, 4).map(x => `${x.company} (${x.share_pct}%)`).join(", ");
 
           box.innerHTML = `
             <div class="table-wrap">
               <table class="reg-table">
                 <thead>
                   <tr>
-                    <th>Horizon</th>
-                    <th style="text-align:left;">Specification (Dep. Var: Forward A − H Total Excess Return in HKD, %)</th>
+                    <th>Hor.</th>
+                    <th style="text-align:left;">Specification (Controls: Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H)</th>
                     <th>β (Prem<sub>t</sub>)</th>
-                    <th>Cluster SE</th>
-                    <th>t-stat</th>
-                    <th>p-value</th>
+                    <th>Firm-Cluster SE</th>
+                    <th>Driscoll–Kraay SE</th>
                     <th>R²</th>
-                    <th>Within R²</th>
                     <th>N</th>
                   </tr>
                 </thead>
                 <tbody>${trs}</tbody>
               </table>
             </div>
-            <div class="table-footnote">Negative β confirms mean reversion: a +10pp higher month-end A–H premium predicts -0.41pp to -1.20pp (3M) and -0.77pp to -1.96pp (6M) lower subsequent A-share minus H-share total returns (including cash dividends in HKD). Non-overlapping rows restrict to quarterly (Mar/Jun/Sep/Dec) and semi-annual (Jun/Dec) endpoints to eliminate overlapping-horizon autocorrelation.</div>
+            <div class="table-footnote"><strong>Interpretation:</strong> Specifications 1–4 confirm statistically robust <em>relative spread convergence / mean reversion</em> (not risk-free alpha), which strengthens when excluding SMIC &amp; Great Wall (18 firms). Specification 5 shows raw forward A-share total returns alone are insignificant (<em>p</em> &gt; 0.50), demonstrating that convergence is driven primarily by H-share relative catch-up rather than standalone A-share declines. Top 6M D10 contributors: ${top6}.</div>
           `;
         }
       }
 
       // ---------------------------------------------------------------------
-      // TAB 4: "WHY CAN'T YOU ARBITRAGE THIS?" FRICTION SIMULATOR
+      // TAB 4: FRICTION SIMULATOR
       // ---------------------------------------------------------------------
       function initTab4() {
         const sel = document.getElementById("sim-stock");
@@ -1994,32 +1629,23 @@
           opt.textContent = `${s.company} (${s.a_ticker} / ${s.h_ticker}) — Prem ${s.latest_premium.toFixed(1)}% · Div ${s.latest_div_yield_h.toFixed(2)}%`;
           sel.appendChild(opt);
         });
-        // Default to PetroChina or ICBC (pick PetroChina or ICBC—let's pick ICBC, clean flagship!)
         sel.value = "icbc";
 
         const updateAll = () => renderTab4();
-        sel.addEventListener("change", updateAll);
-        document.getElementById("sim-amount").addEventListener("input", updateAll);
-        document.getElementById("sim-months").addEventListener("input", updateAll);
-        document.getElementById("sim-borrow").addEventListener("input", updateAll);
-        document.getElementById("sim-conv").addEventListener("input", updateAll);
-        document.getElementById("sim-fx").addEventListener("input", updateAll);
-
+        ["sim-stock", "sim-amount", "sim-months", "sim-borrow", "sim-conv", "sim-fx"].forEach(id => {
+          document.getElementById(id).addEventListener(id === "sim-stock" ? "change" : "input", updateAll);
+        });
         document.querySelectorAll('#sim-investor-group input[name="invType"]').forEach(inp => {
           inp.addEventListener("change", () => {
-            document.querySelectorAll("#sim-investor-group .radio-option").forEach(lbl => {
-              lbl.classList.toggle("selected", lbl.dataset.inv === inp.value);
-            });
-            const borrowSlider = document.getElementById("sim-borrow");
-            borrowSlider.disabled = (inp.value === "mainland");
+            document.querySelectorAll("#sim-investor-group .radio-option").forEach(lbl => lbl.classList.toggle("selected", lbl.dataset.inv === inp.value));
+            document.getElementById("sim-borrow").disabled = (inp.value === "mainland");
             updateAll();
           });
         });
       }
 
       function fmtHKD(val, signed = false) {
-        const abs = Math.abs(val);
-        const s = abs.toLocaleString("en-US", { maximumFractionDigits: 0 });
+        const s = Math.abs(val).toLocaleString("en-US", { maximumFractionDigits: 0 });
         if (val < 0) return `-HK$${s}`;
         return signed && val > 0 ? `+HK$${s}` : `HK$${s}`;
       }
@@ -2040,110 +1666,62 @@
         const cnyhkd = D.meta.kpis.latest_cnyhkd;
         const rmbThresholdHKD = 500000 * cnyhkd;
 
-        // Update readouts
         document.getElementById("sim-stock-snapshot").innerHTML =
-          `Latest A: <strong>¥${s.latest_close_a.toFixed(2)}</strong> (HK$${s.latest_close_a_hkd.toFixed(2)}) · Latest H: <strong>HK$${s.latest_close_h.toFixed(2)}</strong> · Premium: <strong>${s.latest_premium.toFixed(2)}%</strong> · TTM H-Div: <strong>${s.latest_div_yield_h.toFixed(2)}%</strong>`;
+          `Latest A: <strong>¥${s.latest_close_a.toFixed(2)}</strong> (HK$${s.latest_close_a_hkd.toFixed(2)}) · Latest H: <strong>HK$${s.latest_close_h.toFixed(2)}</strong> · Premium: <strong>${s.latest_premium.toFixed(2)}%</strong> · 2026 H-Div: <strong>${s.latest_div_yield_h.toFixed(2)}%</strong>`;
         document.getElementById("sim-amount-label").textContent = `HKD ${capital.toLocaleString("en-US")}`;
         document.getElementById("sim-months-label").textContent = `${months} months (${years.toFixed(2)} yr)`;
-        document.getElementById("sim-borrow-label").textContent = invType === "mainland" ? "N/A (Shorting Prohibited)" : `${borrowRate.toFixed(1)}% p.a.`;
+        document.getElementById("sim-borrow-label").textContent = invType === "mainland" ? "N/A (Shorting Prohibited)" : `${borrowRate.toFixed(1)}% p.a. (stylized)`;
         document.getElementById("sim-conv-label").textContent = `${convPct >= 0 ? "+" : ""}${convPct}%`;
         document.getElementById("sim-fx-label").textContent = `${fxMovePct >= 0 ? "+" : ""}${fxMovePct.toFixed(1)}%`;
 
-        // Structural Barrier Badges
-        const barriers = [
-          `<span class="barrier-badge">⛔ Non-Fungible Clearing: CSDC (A) ≠ CCASS (H)</span>`
-        ];
+        const barriers = [`<span class="barrier-badge">⛔ Non-Fungible Clearing: CSDC (A) ≠ CCASS (H)</span>`];
         if (invType === "mainland") {
           const underGate = capital < rmbThresholdHKD;
-          barriers.push(
-            `<span class="barrier-badge ${underGate ? "" : "warn"}">${underGate ? "🚫 Below" : "⚠ Gate:"} RMB 500k Southbound Threshold (~HK$${Math.round(rmbThresholdHKD).toLocaleString()})</span>`
-          );
-          barriers.push(`<span class="barrier-badge warn">Tax Asymmetry: 20% H-Div Tax vs. 0% A-Share (&gt;1 yr)</span>`);
+          barriers.push(`<span class="barrier-badge ${underGate ? "" : "warn"}">${underGate ? "🚫 Below" : "⚠ Gate:"} RMB 500k Southbound Threshold (~HK$${Math.round(rmbThresholdHKD).toLocaleString()})</span>`);
+          barriers.push(`<span class="barrier-badge warn">Stylized Tax Wedge: 20% H-Div Tax vs. 0% A-Share (&gt;1 yr)</span>`);
         } else {
-          barriers.push(`<span class="barrier-badge warn">Margin Risk: Mark-to-Market Squeeze if Spread Widens</span>`);
-          barriers.push(`<span class="barrier-badge warn">Scarce A-Share Short Inventory (QFII / Stock Connect)</span>`);
+          barriers.push(`<span class="barrier-badge warn">Margin Risk: Shleifer–Vishny Drawdown if Spread Widens</span>`);
+          barriers.push(`<span class="barrier-badge warn">Stylized Short Borrow &amp; Execution Benchmark</span>`);
         }
         document.getElementById("sim-barriers").innerHTML = barriers.join("");
 
-        // Economics Calculation:
-        // Gross theoretical spread gain if A and H converged 100% to parity:
-        // Buying H at P_H when A trades at P_H*(1+prem) implies theoretical parity upside = prem / (1 + prem) on short-A/long-H pair (or relative discount captured).
-        // Using exact relative gap = capital * (premDec / (1 + premDec)) keeps gains bounded and exact for paired notional!
         const grossParityGain = capital * (premDec / (1.0 + premDec));
         const realizedSpreadGross = grossParityGain * (convPct / 100.0);
-        const unclosedSpread = realizedSpreadGross - grossParityGain; // negative unless convPct == 100
-
-        // Dividend Tax Drag:
-        // Mainland Retail via Southbound Connect: pays 20% withholding tax on H-share dividends vs 0% on A-shares held > 1 year -> net incremental tax drag = 20% * DivYield_H * years * capital
-        // Foreign Institutional Long-H / Short-A: receives H-div net of 10% PRC corporate withholding tax, pays gross A-share dividend on short leg;
-        // net tax drag = -10% * DivYield_H * years * capital (plus small positive yield carry if H-yield > A-yield, net effect shown cleanly!)
+        const unclosedSpread = realizedSpreadGross - grossParityGain;
         const divTaxRate = invType === "mainland" ? 0.20 : 0.10;
         const divTaxDrag = -capital * divHDec * divTaxRate * years;
-
-        // Short Borrow Cost:
         const borrowDrag = invType === "mainland" ? 0.0 : -capital * (borrowRate / 100.0) * years;
-
-        // Stamp Duty, Exchange Levies & Round-Trip Trading Friction:
-        // HK stamp duty 0.10% each side (0.20% RT) + brokerage/SFC/HKEX levies (~0.10% RT) = 0.30% for Mainland single-leg H-share
-        // Foreign Inst two-leg (Long H + Short A): HK 0.30% RT + A-share 0.05% sell stamp + Connect/handling/bid-ask 0.15% = 0.50% RT
         const tradingCostRate = invType === "mainland" ? 0.0030 : 0.0050;
         const tradingDrag = -capital * tradingCostRate;
-
-        // FX Impact:
-        // If CNY strengthens (+fxMovePct):
-        // - Mainland Retail holding HKD asset measured in RMB suffers -fxMovePct translation drag
-        // - Foreign Inst short CNY A-share / long HKD H-share suffers -fxMovePct on the unhedged short-CNY leg
         const fxImpact = -capital * (fxMovePct / 100.0);
-
         const totalExplicitFrictions = divTaxDrag + borrowDrag + tradingDrag + fxImpact;
         const netPnL = realizedSpreadGross + totalExplicitFrictions;
 
-        // Update KPI strip
         document.getElementById("sk-gross").textContent = fmtHKD(grossParityGain, true);
         document.getElementById("sk-gross-pct").textContent = `${((grossParityGain / capital) * 100).toFixed(2)}% theoretical parity gap`;
-
         const elConv = document.getElementById("sk-conv");
         elConv.textContent = fmtHKD(realizedSpreadGross, true);
         elConv.className = "sk-v " + (realizedSpreadGross >= 0 ? "pos" : "neg");
         document.getElementById("sk-conv-pct").textContent = `At ${convPct >= 0 ? "+" : ""}${convPct}% spread convergence`;
-
         document.getElementById("sk-drag").textContent = fmtHKD(totalExplicitFrictions, true);
         document.getElementById("sk-drag-pct").textContent = `${((totalExplicitFrictions / capital) * 100).toFixed(2)}% of notional`;
-
         const elNet = document.getElementById("sk-net");
         elNet.textContent = fmtHKD(netPnL, true);
         elNet.className = "sk-v " + (netPnL >= 0 ? "pos" : "neg");
         document.getElementById("sk-net-pct").textContent = `${netPnL >= 0 ? "+" : ""}${((netPnL / capital) * 100).toFixed(2)}% net (${(((netPnL / capital) / years) * 100).toFixed(1)}% ann.)`;
 
-        // Waterfall Chart
-        const wfX = [
-          "Gross Parity<br>Gap (100%)",
-          "Unclosed<br>Spread",
-          "Dividend<br>Tax Drag",
-          "Short<br>Borrow Fee",
-          "Stamp &<br>Trading",
-          "CNY/HKD<br>FX Impact",
-          "Net Realized<br>P&L"
-        ];
-        const wfY = [
-          grossParityGain,
-          unclosedSpread,
-          divTaxDrag,
-          borrowDrag,
-          tradingDrag,
-          fxImpact,
-          netPnL
-        ];
-        const wfMeasure = ["absolute", "relative", "relative", "relative", "relative", "relative", "total"];
-        const wfText = wfY.map((v, i) => i === 6 ? fmtHKD(v, true) : fmtHKD(v, i > 0));
+        const wfY = [grossParityGain, unclosedSpread, divTaxDrag, borrowDrag, tradingDrag, fxImpact, netPnL];
+        const yValsCum = [0, grossParityGain, realizedSpreadGross, realizedSpreadGross + divTaxDrag, realizedSpreadGross + divTaxDrag + borrowDrag, netPnL];
+        const yPadMax = Math.max(...yValsCum, grossParityGain) * 1.24 + capital * 0.02;
+        const yPadMin = Math.min(...yValsCum, 0) * 1.24 - capital * 0.02;
 
-        const wfTrace = {
+        Plotly.react("chart-t4-waterfall", [{
           type: "waterfall",
           orientation: "v",
-          measure: wfMeasure,
-          x: wfX,
+          measure: ["absolute", "relative", "relative", "relative", "relative", "relative", "total"],
+          x: ["Gross Parity<br>Gap (100%)", "Unclosed<br>Spread", "Dividend<br>Tax Drag", "Short<br>Borrow Fee", "Stamp &<br>Trading", "CNY/HKD<br>FX Impact", "Net Realized<br>P&L"],
           y: wfY,
-          text: wfText,
+          text: wfY.map((v, i) => i === 6 ? fmtHKD(v, true) : fmtHKD(v, i > 0)),
           textposition: "outside",
           textfont: { size: 11, family: BASE_FONT.family, color: COLORS.navy },
           connector: { line: { color: "#cbd5e1", width: 1.2, dash: "dot" } },
@@ -2151,79 +1729,24 @@
           decreasing: { marker: { color: COLORS.red } },
           totals: { marker: { color: netPnL >= 0 ? COLORS.navy : "#7f1d1d" } },
           hovertemplate: "<b>%{x}</b><br>%{text}<extra></extra>"
-        };
-
-        const yValsCum = [0, grossParityGain, realizedSpreadGross, realizedSpreadGross + divTaxDrag, realizedSpreadGross + divTaxDrag + borrowDrag, netPnL];
-        const yPadMax = Math.max(...yValsCum, grossParityGain) * 1.22 + capital * 0.02;
-        const yPadMin = Math.min(...yValsCum, 0) * 1.22 - capital * 0.02;
-
-        const wfLayout = {
-          font: BASE_FONT,
-          paper_bgcolor: "#ffffff",
-          plot_bgcolor: "#ffffff",
-          margin: { l: 74, r: 20, t: 20, b: 54 },
-          showlegend: false,
+        }], {
+          font: BASE_FONT, paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
+          margin: { l: 74, r: 20, t: 20, b: 54 }, showlegend: false,
           xaxis: { tickfont: { size: 11 } },
-          yaxis: {
-            title: "P&L Impact (HKD)",
-            tickprefix: "HK$",
-            gridcolor: COLORS.grid,
-            range: [yPadMin, yPadMax],
-            zeroline: true,
-            zerolinecolor: "#334155",
-            zerolinewidth: 1.2
-          }
-        };
-        Plotly.react("chart-t4-waterfall", [wfTrace], wfLayout, PLOTLY_CONFIG);
+          yaxis: { title: "P&L Impact (HKD)", tickprefix: "HK$", gridcolor: COLORS.grid, range: [yPadMin, yPadMax], zeroline: true, zerolinecolor: "#334155", zerolinewidth: 1.2 }
+        }, PLOTLY_CONFIG);
 
-        // Itemized Breakdown Table
         const rows = [
-          {
-            name: "Gross Theoretical Parity Gap",
-            mech: `Full parity convergence on ${s.company} (${s.latest_premium.toFixed(2)}% current premium → ${(premDec / (1 + premDec) * 100).toFixed(2)}% relative discount)`,
-            val: grossParityGain
-          },
-          {
-            name: "Unclosed Spread (Non-Convergence)",
-            mech: `Assumes ${convPct >= 0 ? "+" : ""}${convPct}% spread convergence over ${months}m; negative values reflect Shleifer–Vishny spread-widening risk`,
-            val: unclosedSpread
-          },
-          {
-            name: "Dividend Withholding Tax Drag",
-            mech: invType === "mainland"
-              ? `20% Southbound H-share dividend tax vs. 0% on A-shares held >1 yr (on ${s.latest_div_yield_h.toFixed(2)}% TTM H-yield)`
-              : `10% PRC corporate H-share withholding tax on long leg (on ${s.latest_div_yield_h.toFixed(2)}% TTM H-yield)`,
-            val: divTaxDrag
-          },
-          {
-            name: "A-Share Short Borrow Cost",
-            mech: invType === "mainland"
-              ? "N/A — Mainland retail investors cannot execute cross-border A-share short arbitrage"
-              : `${borrowRate.toFixed(1)}% p.a. annualized A-share stock-loan fee × ${years.toFixed(2)} yr via QFII/Connect`,
-            val: borrowDrag
-          },
-          {
-            name: "Stamp Duty & Trading Fees",
-            mech: invType === "mainland"
-              ? "0.30% round-trip (HK 0.10% stamp duty each way + brokerage & HKEX/SFC levies)"
-              : "0.50% round-trip across both legs (HK 0.20% RT stamp + Mainland 0.05% sell stamp + Connect/execution)",
-            val: tradingDrag
-          },
-          {
-            name: "CNY / HKD FX Translation Impact",
-            mech: `Unhedged ${fxMovePct >= 0 ? "+" : ""}${fxMovePct.toFixed(1)}% CNY/HKD move (stronger CNY hurts long-HKD / short-CNY positions)`,
-            val: fxImpact
-          },
-          {
-            name: "Net Realized P&L",
-            mech: `Net outcome after all modeled frictions (${years.toFixed(2)} yr horizon)`,
-            val: netPnL,
-            isTotal: true
-          }
+          { name: "Gross Theoretical Parity Gap", mech: `Full parity convergence on ${s.company} (${s.latest_premium.toFixed(2)}% current premium → ${(premDec / (1 + premDec) * 100).toFixed(2)}% relative discount)`, val: grossParityGain },
+          { name: "Unclosed Spread (Non-Convergence)", mech: `Stylized ${convPct >= 0 ? "+" : ""}${convPct}% spread convergence over ${months}m; negative values reflect spread-widening drawdown risk`, val: unclosedSpread },
+          { name: "Dividend Withholding Tax Drag", mech: invType === "mainland" ? `Stylized 20% Southbound H-share tax vs. 0% A-share (>1 yr) on ${s.latest_div_yield_h.toFixed(2)}% H-yield` : `Stylized 10% PRC corporate H-share tax on long leg (${s.latest_div_yield_h.toFixed(2)}% H-yield)`, val: divTaxDrag },
+          { name: "A-Share Short Borrow Cost", mech: invType === "mainland" ? "N/A — Mainland retail investors cannot short A-shares cross-border" : `Stylized ${borrowRate.toFixed(1)}% p.a. A-share borrow fee × ${years.toFixed(2)} yr via QFII/Connect`, val: borrowDrag },
+          { name: "Stamp Duty & Trading Fees", mech: invType === "mainland" ? "Stylized 0.30% round-trip (HK stamp duty + brokerage/levies)" : "Stylized 0.50% round-trip across both legs (HK + Mainland stamp & execution)", val: tradingDrag },
+          { name: "CNY / HKD FX Translation Impact", mech: `Stylized unhedged ${fxMovePct >= 0 ? "+" : ""}${fxMovePct.toFixed(1)}% CNY/HKD move`, val: fxImpact },
+          { name: "Net Realized P&L", mech: `Net simulated outcome over ${years.toFixed(2)} yr horizon (stylized benchmarks)`, val: netPnL, isTotal: true }
         ];
 
-        const tbody = document.getElementById("sim-breakdown-tbody");
-        tbody.innerHTML = rows.map(r => `
+        document.getElementById("sim-breakdown-tbody").innerHTML = rows.map(r => `
           <tr style="${r.isTotal ? "background:#f1f5f9;font-weight:700;border-top:2px solid var(--navy);" : ""}">
             <td>${r.name}</td>
             <td style="white-space:normal;color:var(--text-muted);font-size:12px;">${r.mech}</td>
@@ -2234,67 +1757,39 @@
       }
 
       // ---------------------------------------------------------------------
-      // TAB ROUTING & LAZY RESIZE HYGIENE
+      // TAB ROUTING & LAZY RESIZE
       // ---------------------------------------------------------------------
       const renderedTabs = new Set();
-
       function activateTab(tabId) {
         document.querySelectorAll(".tab-btn").forEach(btn => {
           const on = btn.dataset.tab === tabId;
           btn.classList.toggle("active", on);
           btn.setAttribute("aria-selected", on ? "true" : "false");
         });
-        document.querySelectorAll(".tab-panel").forEach(p => {
-          p.classList.toggle("active", p.id === tabId);
-        });
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === tabId));
 
         if (tabId === "tab1") {
-          if (!renderedTabs.has("tab1")) {
-            renderTab1Main();
-            renderTab1Macro();
-            renderedTabs.add("tab1");
-          } else {
-            Plotly.Plots.resize("chart-t1-main");
-            Plotly.Plots.resize("chart-t1-macro");
-          }
+          if (!renderedTabs.has("tab1")) { renderTab1Main(); renderTab1Macro(); renderedTabs.add("tab1"); }
+          else { Plotly.Plots.resize("chart-t1-main"); Plotly.Plots.resize("chart-t1-macro"); }
         } else if (tabId === "tab2") {
-          if (!renderedTabs.has("tab2")) {
-            renderTab2Selected();
-            renderedTabs.add("tab2");
-          } else {
-            Plotly.Plots.resize("chart-t2-prices");
-            Plotly.Plots.resize("chart-t2-premium");
-          }
+          if (!renderedTabs.has("tab2")) { renderTab2Selected(); renderedTabs.add("tab2"); }
+          else { Plotly.Plots.resize("chart-t2-prices"); Plotly.Plots.resize("chart-t2-premium"); }
         } else if (tabId === "tab3") {
-          if (!renderedTabs.has("tab3")) {
-            renderTab3Charts();
-            renderedTabs.add("tab3");
-          } else {
-            Plotly.Plots.resize("chart-t3-scatter");
-            Plotly.Plots.resize("chart-t3-deciles");
-          }
+          if (!renderedTabs.has("tab3")) { renderTab3Charts(); renderedTabs.add("tab3"); }
+          else { Plotly.Plots.resize("chart-t3-scatter"); Plotly.Plots.resize("chart-t3-deciles"); }
         } else if (tabId === "tab4") {
-          if (!renderedTabs.has("tab4")) {
-            renderTab4();
-            renderedTabs.add("tab4");
-          } else {
-            Plotly.Plots.resize("chart-t4-waterfall");
-          }
+          if (!renderedTabs.has("tab4")) { renderTab4(); renderedTabs.add("tab4"); }
+          else { Plotly.Plots.resize("chart-t4-waterfall"); }
         }
       }
 
-      document.querySelectorAll(".tab-btn").forEach(btn => {
-        btn.addEventListener("click", () => activateTab(btn.dataset.tab));
-      });
-
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => activateTab(btn.dataset.tab)));
       window.addEventListener("resize", () => {
         const activePanel = document.querySelector(".tab-panel.active");
-        if (!activePanel) return;
-        activePanel.querySelectorAll(".js-plotly-plot").forEach(el => Plotly.Plots.resize(el));
+        if (activePanel) activePanel.querySelectorAll(".js-plotly-plot").forEach(el => Plotly.Plots.resize(el));
       });
 
-      // Boot sequence
-      initKPIs();
+      initDynamicCopy();
       initTab1Controls();
       initTab2();
       initTab3();

@@ -1,0 +1,9 @@
+Series,Transform,ADF_Stat,p_value,Lags_Used,N_Obs,Stationary_5pct
+VW_All,Level,-2.573,0.0988,1,142,No (Unit Root)
+VW_All,First Diff (Δ),-12.616,0.0,0,142,Yes
+Yield_Spread,Level,0.08,0.9647,1,142,No (Unit Root)
+Yield_Spread,First Diff (Δ),-8.998,0.0,0,142,Yes
+FX_Monthly_Chg_Pct,Level,-9.407,0.0,0,143,Yes
+FX_Monthly_Chg_Pct,First Diff (Δ),-7.954,0.0,8,134,Yes
+Market_Log_Rel_Turnover,Level,-3.258,0.0169,2,141,Yes
+Market_Log_Rel_Turnover,First Diff (Δ),-9.813,0.0,2,140,Yes

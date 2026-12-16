@@ -1,11 +1,11 @@
-Horizon,Specification,Coef_AH_Premium_End,SE_Clustered,t_stat,p_value,Stars,Intercept,R2,R2_Within,N,Controls,Month_FE,Firm_FE
-3M,Pooled OLS (Firm-Clustered SE),-0.0411,0.0087,-4.73,0.0,***,1.4032,0.0306,,2633,None,No,No
-3M,Month FE + Firm Controls,-0.0504,0.0056,-9.068,0.0,***,,0.2539,0.0355,2633,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
-3M,Two-Way FE (Firm + Month FE) + Controls,-0.1201,0.0295,-4.075,0.0006,***,,0.2976,0.0865,2633,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,Yes
-3M,Non-Overlapping Robustness (Quarterly (Mar/Jun/Sep/Dec)),-0.0406,0.0096,-4.246,0.0,***,1.3363,0.032,,880,None (Non-Overlapping),No,No
-3M,Non-Overlapping + Month FE + Controls (Quarterly (Mar/Jun/Sep/Dec)),-0.0525,0.0079,-6.614,0.0,***,,0.2364,0.0413,880,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
-6M,Pooled OLS (Firm-Clustered SE),-0.0772,0.0166,-4.645,0.0,***,2.2171,0.0644,,2573,None,No,No
-6M,Month FE + Firm Controls,-0.0899,0.009,-9.988,0.0,***,,0.3079,0.0717,2573,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
-6M,Two-Way FE (Firm + Month FE) + Controls,-0.1958,0.0413,-4.747,0.0001,***,,0.3855,0.1586,2573,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,Yes
-6M,Non-Overlapping Robustness (Semi-Annual (Jun/Dec)),-0.0742,0.0229,-3.247,0.0012,***,2.3284,0.0619,,431,None (Non-Overlapping),No,No
-6M,Non-Overlapping + Month FE + Controls (Semi-Annual (Jun/Dec)),-0.08,0.0215,-3.725,0.0014,***,,0.2597,0.0638,431,"log(MCap), Log_Rel_Share_Vol, DivYield_H",Yes,No
+Horizon,Specification,Dep_Var,Coef_AH_Premium_End,SE_Clustered,t_Clustered,p_Clustered,Stars_Clustered,SE_DK,t_DK,p_DK,Stars_DK,R2,R2_Within,N,Firms,Month_FE,Controls,DK_MaxLags
+3M,1. Pooled OLS (Full 20 Firms),Fwd A-H Excess (HKD %),-0.0421,0.0089,-4.71,0.0002,***,0.0112,-3.75,0.0003,***,0.0338,,2613,20,No,None,4
+3M,2. Month FE + Controls (Full 20 Firms),Fwd A-H Excess (HKD %),-0.0433,0.0122,-3.56,0.0021,***,0.012,-3.61,0.0004,***,0.2612,0.0357,2613,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",4
+3M,3. Non-Overlapping Quarterly + Month FE + Controls,Fwd A-H Excess (HKD %),-0.044,0.0146,-3.01,0.0073,***,0.0112,-3.93,0.0003,***,0.2361,0.0375,878,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",2
+3M,4. Excl. SMIC & Great Wall (18 Firms) + Month FE + Controls,Fwd A-H Excess (HKD %),-0.0718,0.0121,-5.93,0.0,***,0.0102,-7.02,0.0,***,0.2855,0.0528,2399,18,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",4
+3M,5. Raw Fwd A-Share Total Return (HKD %) + Month FE + Controls,Raw Fwd A-Share (HKD %),-0.0074,0.0109,-0.68,0.5065,,0.0159,-0.47,0.6422,,0.3341,0.0058,2613,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",4
+6M,1. Pooled OLS (Full 20 Firms),Fwd A-H Excess (HKD %),-0.0775,0.0171,-4.53,0.0002,***,0.0198,-3.91,0.0001,***,0.0654,,2553,20,No,None,6
+6M,2. Month FE + Controls (Full 20 Firms),Fwd A-H Excess (HKD %),-0.079,0.0214,-3.7,0.0015,***,0.0202,-3.91,0.0001,***,0.3074,0.0705,2553,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",6
+6M,3. Non-Overlapping Semi-Annual + Month FE + Controls,Fwd A-H Excess (HKD %),-0.0777,0.0302,-2.57,0.0187,**,0.0204,-3.8,0.001,***,0.2729,0.0681,429,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",2
+6M,4. Excl. SMIC & Great Wall (18 Firms) + Month FE + Controls,Fwd A-H Excess (HKD %),-0.1325,0.0219,-6.06,0.0,***,0.0157,-8.46,0.0,***,0.3486,0.1077,2345,18,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",6
+6M,5. Raw Fwd A-Share Total Return (HKD %) + Month FE + Controls,Raw Fwd A-Share (HKD %),-0.0131,0.0218,-0.6,0.5546,,0.0252,-0.52,0.604,,0.3087,0.0074,2553,20,Yes,"Static log(MCap), Log_Rel_Turnover, Lag1_DivYield_H",6

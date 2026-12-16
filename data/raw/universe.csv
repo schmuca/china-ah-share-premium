@@ -1,0 +1,21 @@
+Company,Slug,Sector_Group,A_Ticker,H_Ticker
+ICBC,icbc,Financials,601398.SS,1398.HK
+CCB,ccb,Financials,601939.SS,0939.HK
+BOC,boc,Financials,601988.SS,3988.HK
+CMB,cmb,Financials,600036.SS,3968.HK
+Ping An,ping_an,Financials,601318.SS,2318.HK
+CITIC Sec,citic_sec,Financials,600030.SS,6030.HK
+PetroChina,petrochina,Energy/Industrials,601857.SS,0857.HK
+Sinopec,sinopec,Energy/Industrials,600028.SS,0386.HK
+Shenhua,shenhua,Energy/Industrials,601088.SS,1088.HK
+Zijin,zijin,Energy/Industrials,601899.SS,2899.HK
+CRRC,crrc,Energy/Industrials,601766.SS,1766.HK
+Conch Cement,conch_cement,Energy/Industrials,600585.SS,0914.HK
+Air China,air_china,Energy/Industrials,601111.SS,0753.HK
+BYD,byd,Tech/Auto/Consumer,002594.SZ,1211.HK
+Great Wall,great_wall,Tech/Auto/Consumer,601633.SS,2333.HK
+SMIC,smic,Tech/Auto/Consumer,688981.SS,0981.HK
+ZTE,zte,Tech/Auto/Consumer,000063.SZ,0763.HK
+WuXi AppTec,wuxi_apptec,Tech/Auto/Consumer,603259.SS,2359.HK
+Haier,haier,Tech/Auto/Consumer,600690.SS,6690.HK
+Tsingtao,tsingtao,Tech/Auto/Consumer,600600.SS,0168.HK

@@ -1,0 +1,6 @@
+Dataset,Source,Files
+A-shares & H-shares Daily Close/Volume,"Yahoo Finance (yfinance, auto_adjust=False, split-adjusted Close)","a_shares_close.csv, h_shares_close.csv, a_shares_volume.csv, h_shares_volume.csv"
+CNY/HKD FX Rate,"Yahoo Finance (yfinance, CNYHKD=X, auto_adjust=False)",fx_cnyhkd.csv
+US 10Y Treasury Yield,Eastmoney RPTA_WEB_TREASURYYIELD (EMG00001310),us_10y_eastmoney_emg00001310.csv
+China 10Y Government Bond Yield,ChinaBond benchmark via Eastmoney RPTA_WEB_TREASURYYIELD (EMM00166466),cn_10y_chinabond_eastmoney_emm00166466.csv
+Ticker Metadata & Historical Cash Dividends,Yahoo Finance (yf.Ticker().info & yf.Ticker().dividends since 2014-01-01),"ticker_metadata.csv, dividends_history.csv"

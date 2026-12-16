@@ -1,5 +1,9 @@
-Model,Variable,Label,Coef,SE_HAC,t_stat,p_value,Stars,R2,R2_Adj,N_Months,HAC_MaxLags
-Market TS: VW AH Premium Index (HAC maxlags=6),const,Intercept,24.0545,2.4951,9.641,0.0,***,0.203,0.1859,144,6
-Market TS: VW AH Premium Index (HAC maxlags=6),Yield_Spread,"Yield_Spread (US10Y - CN10Y, pp)",1.643,0.8648,1.9,0.0575,*,0.203,0.1859,144,6
-Market TS: VW AH Premium Index (HAC maxlags=6),FX_Monthly_Chg_Pct,FX_Monthly_Chg_Pct (CNY/HKD %),0.0001,0.5115,0.0,0.9999,,0.203,0.1859,144,6
-Market TS: VW AH Premium Index (HAC maxlags=6),Market_Log_Rel_Share_Vol,Market_Log_Rel_Share_Vol (Mean log Vol_A/Vol_H),6.2796,3.027,2.075,0.038,**,0.203,0.1859,144,6
+Specification,Variable,Label,Coef,SE_HAC,t_stat,p_value,Stars,R2,R2_Adj,N_Months,HAC_MaxLags
+Levels,const,Intercept,30.1257,1.5773,19.1,0.0,***,0.2273,0.2107,144,6
+Levels,Yield_Spread,"Yield_Spread (US10Y - CN10Y, pp)",1.5054,0.8617,1.747,0.0806,*,0.2273,0.2107,144,6
+Levels,FX_Monthly_Chg_Pct,FX_Monthly_Chg_Pct (CNY/HKD %),-0.0323,0.4876,-0.066,0.9473,,0.2273,0.2107,144,6
+Levels,Market_Log_Rel_Turnover,Market_Log_Rel_Turnover (Mean),7.2881,3.048,2.391,0.0168,**,0.2273,0.2107,144,6
+First Differences,const,Intercept,0.1085,0.3033,0.358,0.7205,,0.0426,0.022,143,6
+First Differences,dYield_Spread,Δ Yield_Spread (pp),-0.3594,2.0076,-0.179,0.8579,,0.0426,0.022,143,6
+First Differences,FX_Monthly_Chg_Pct,FX_Monthly_Chg_Pct (CNY/HKD %),-0.1319,0.2176,-0.606,0.5443,,0.0426,0.022,143,6
+First Differences,dMarket_Log_Rel_Turnover,Δ Market_Log_Rel_Turnover,4.2921,1.7632,2.434,0.0149,**,0.0426,0.022,143,6
